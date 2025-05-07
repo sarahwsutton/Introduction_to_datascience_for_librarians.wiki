@@ -2,7 +2,7 @@
 
 **[About](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki)**
 
-**[Chapter 1 - What's in it for librarians?](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/f5676778bd626ded2c79d047fbe9ecaccfc67a15/Chapter%201.ipynb)**
+**[Chapter 1 - What's in it for librarians?](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-1:-What's-in-it-for-Librarians%3F)**
 
 1.1 What is data science?
 
