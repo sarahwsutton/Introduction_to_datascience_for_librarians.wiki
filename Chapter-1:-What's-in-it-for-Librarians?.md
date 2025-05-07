@@ -7,7 +7,8 @@ Don't let the first sentence of this definition of data science throw you off. Y
 Think of data science as another tool in the librarian's tool kit.
 
 ### Figure 1. Data Science as a Discipline
-
+![Chart](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/DataScienceAsDiscipline.jpg)
+(Viterbi School of Engineering, University of Southern California, 2021)
 
 
 As a way of considering the breadth of data science, consider statistics. Statistics is a body of mathematical knowledge that’s applied in many, many different disciplines as well as being a discipline itself. Data science is the same. It’s a discipline itself, but it’s also a body of knowledge that can be applied in many, many other disciplines. If you look closely at the visualization in Figure 1, you’ll see words like privacy,
@@ -28,6 +29,6 @@ As long ago as the mid 2000s libraries were providing data services. The Texas D
 The idea was that rather than each institution spending dollars and man-hours on their own repositories, they could combine those efforts, share the workload, and make those research results more widely available. TDL's collection included not only the final reports of
 research like journal articles, but also the other research by products such as interim progress reports to grant funders of research, audio and video materials related to research, and even the raw data upon which research was being conducted.
 
-Next: Chapter 2 - 
+Next: Chapter 2 - Python Programming for Data Science
 
 
