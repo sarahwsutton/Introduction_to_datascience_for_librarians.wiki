@@ -6,11 +6,12 @@ IDEs come in a variety of levels of complexity from simple, like Google Colabora
 
 In addition to IDEs, many advanced programmers will use their computer's command line interface, or CLI for short. The CLI appears as an almost blank window, see Figure 2.1. It is text-based means of communicating commands to a computer's operating system.
 
-### Figure 2.1 Command line interface on my macbook air.
+### Figure 2.1 Command line interface on my Macbook Air.
+![Command line interface](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-1CLI.jpg)
 
 For the exercizes and examples in this book we'll be using Google Colab because you can store files on an existing Google account and because it does not require you to download and configure any new software to use it. It is recommended for this course that you use your student Google account with Colab.
 
-###Exercise 2.1 Using Google Colab
+### Exercise 2.1 Using Google Colab
 #### Step 1####
 To get started, you should navigate to and log in to your student Google account. Once there, it is recommended that you create a new folder in which to save the files you create while working through the exercises in this book.
 
