@@ -2,7 +2,7 @@
 
 By Sarah W. Sutton, Ph.D.
 
-## Preface
+## About
 This open textbook was written for a course by the same name taught in the School of Library and Informaton Management at Emporia State University. It assumes no prior knowledge of data science, computer science, or programming.
 
 The course and this textbook have their roots in a personal learning project I  completed during the COVID-19 pandemic, studying data analyitics at Kansas State University. I studied programming languages like R and Python, data analytics including statistical analysis of data, how to work with, study, and analyze big data, that is "data sets that are too big to be dealt with by traditional data-processing software" ("Big data", 2025) and computing systems. The term data science incorporates all those things.
