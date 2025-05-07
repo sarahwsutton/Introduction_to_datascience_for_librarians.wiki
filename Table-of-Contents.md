@@ -8,7 +8,7 @@
 
 1.2 Why learn about data science? What's in is for librarians?
 
-**[Chapter 2 - Python programming for data science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/f5676778bd626ded2c79d047fbe9ecaccfc67a15/Chapter%202.ipynb)**
+**[Chapter 2 - Python programming for data science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-2-%E2%80%90-Python-Programming-for-Data-Science)**
 
 2.1 Getting started in Google CoLab
 
