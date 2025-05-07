@@ -1,6 +1,6 @@
 ## Table of Contents
 
-**[Preface](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/1219fa89c4a56db1cf40b7445df4c61c4f14ea7e/Preface.ipynb)**
+**[About](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki)**
 
 **[Chapter 1 - What's in it for librarians?](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/f5676778bd626ded2c79d047fbe9ecaccfc67a15/Chapter%201.ipynb)**
 
