@@ -29,6 +29,6 @@ As long ago as the mid 2000s libraries were providing data services. The Texas D
 The idea was that rather than each institution spending dollars and man-hours on their own repositories, they could combine those efforts, share the workload, and make those research results more widely available. TDL's collection included not only the final reports of
 research like journal articles, but also the other research by products such as interim progress reports to grant funders of research, audio and video materials related to research, and even the raw data upon which research was being conducted.
 
-Next: [Chapter 2 - Python Programming for Data Science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-1:-What's-in-it-for-Librarians%3F)
+Next: [Chapter 2 - Python Programming for Data Science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-2-%E2%80%90-Python-Programming-for-Data-Science)
 
 
