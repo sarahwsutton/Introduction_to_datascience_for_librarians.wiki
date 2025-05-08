@@ -76,3 +76,22 @@ Comments made with a hash mark can only be use on a single line. If you need mor
 What do you think will be output to your screen based on the following code with comments?
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.3%20output.png)
+
+### 2.4 Variables and data types ###
+
+In order to work with data in Python, you have to give it a name and a value. The combination is referred to as a **variable**.The variable name is how you will refer to the data when you want the computer to do somthing with it. The value is the data itself. The value can be a single number or letter or a huge list of things.
+
+Let's continue working with the print() function to look at a simple example of a variable.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.4.1%20output.png)
+
+You can also use Python to do other thing to variables, like add them together.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.4.2%20output.png)
+
+Notice that I didn't have to re-define x, it was still equal to 13 because Python once you've assigned a value to a variable, it doesn't change unless you take an action to change it.
+
+It's important to know that variable names are case sensitive. It's also important not to use words Python is already using as variable names. Use the code below to view a list of these words that should not be used as variable names.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.4.3%20output.png)
+Note that the output in this image is partial. You should open the interactive version of this chapter and run this code snippet to see the whole list.
