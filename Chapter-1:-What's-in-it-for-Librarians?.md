@@ -7,7 +7,7 @@ Don't let the first sentence of this definition of data science throw you off. Y
 Think of data science as another tool in the librarian's tool kit.
 
 ### Figure 1.1 Data Science as a Discipline
-![Chart](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/DataScienceAsDiscipline.jpg)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/1.1DataScienceAsDiscipline.jpg)
 (Viterbi School of Engineering, University of Southern California, 2021)
 
 
