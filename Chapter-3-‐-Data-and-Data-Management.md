@@ -114,4 +114,4 @@ U.S. Census Bureau. (2023). *Using the American Community Survey Table-Based Sum
 
 U.S. Department of Health and Human Services (HHS). (2021). *Lesson 3: What are IRBs?.* Retrieved April 22, 2025 from https://www.hhs.gov/ohrp/education-and-outreach/online-education/human-research-protection-training/lesson-3-what-are-irbs/index.html
 
-Continue on to [Chapter 4:](Continue on to [Chapter 3:](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-4-%E2%80%90-Preparing-Data-for-Analysis)
+Continue on to [Chapter 4:](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-4-%E2%80%90-Preparing-Data-for-Analysis)
