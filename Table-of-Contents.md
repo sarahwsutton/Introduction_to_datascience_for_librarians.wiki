@@ -38,7 +38,7 @@
 
 3.6 Conclusion
 
-**Chapter 4 Preparing Data for Analysis**
+[**Chapter 4 Preparing Data for Analysis**](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-4-%E2%80%90-Preparing-Data-for-Analysis)
 
 4.1 Introduction
 
