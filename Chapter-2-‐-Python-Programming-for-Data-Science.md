@@ -95,3 +95,85 @@ It's important to know that variable names are case sensitive. It's also importa
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.4.3%20output.png)
 Note that the output in this image is partial. You should open the interactive version of this chapter and run this code snippet to see the whole list.
+
+It's easy to get into the habit of using short, generic variable names like x or y, but it's not recommended. It's better to use a descriptive name because this will help you to remember what the variable contains. There are a few other rules for variables names:
+
+* A variable name must start with a letter or the underscore character
+* A variable name cannot start with a number
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+* Variable names are case-sensitive (age, Age and AGE are three different variables) (W3Schools, 2025).
+
+Python categorizes data values into **types** in order to more easily take action on them. The actions you can take depend on the type (or category) of data. For instance, a data value could be a number or a letter. You can add one number to another number as we did above, but you can't add a number and a letter.
+
+Python assigns a data type to variables you create automatically based on the syntax you use to create them. In Table 2.1 below are the types of data we'll be working with, a definition of the type, the syntax for creating the data type, and an example.
+
+Table 2.1 Python data types
+![table of python data types](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Table%202-1%20Python%20data%20types.png)
+
+You may be wondering about the syntax for integers and floats. The simple answer is that they don't require any special syntax for Python to recognize them as integers and floats.
+
+You may also be wondering about the difference bewteen a list and a tuple. They are very similar, but tuples, like integers, floats, strings, and Booleans, are immutable. In other words, once you've created them they can't be changed. Instead, a new variable is created every time you need to change it. Tuples are mutable, that is, they can be changed.
+
+If you have a variable and aren't sure what kind of data it contains, you can use the type() function to find out.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/type(x).png)
+
+Remember when we assigned the value 14 to the variable x above?
+
+Finally, if a variable is one type and you need it to be another, you can often (but not always) "cast" it to that other type.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/myString%3Dstr(3).png)
+
+### 2.5 Functions and Methods ###
+
+When I was first learning Python, I had trouble with the difference between functions and methods. As we learned in section 2.2 above, a Python function is a pre-written piece of code that sends a command to the computer. It has a name, like print, which is used to invoke it, followed by a set of parentheses in which you sometimes must insert an argument.
+
+Strictly speaking, a method is a special kind of function, special because it doesn't stand alone but rather is associated with an object.
+
+The term object has a special and important meaning in Python. If you Googled "what is an object in Python," you may read that "an object is an instance of a class." For our (very basic) purposes, think of a class as an abstraction and instance as one occurance of that abstraction. For example, if car is the abstraction, then a car dealer's lot full of Chevrolets is one instance of the class called car.
+
+In Python, a method is a piece of code that has a relationship with an object. For a function to work, you often have to pass it some data on which to take action. For example print() doesn't work unless you tell it what to print by inserting some data between the parentheses. A method has data, in the form of an object, embedded in it.
+
+In terms of syntax, a method looks like a function but it's attached to an object by a period:
+
+object.method()
+
+A simple method used on a variable that is a string is .capitalize()
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/CreateStringVar.png)
+
+### 2.6 Python Libraries Dataframes ###
+
+Python has a lot of built in functions that are used for simple and/or common tasks. We've already used the print() function, which outputs something to your screen (rather than printing it on a local printer). The print() function is built in to Python, but there are also collections of functions called **libraries** that can be imported into and used in Python for various specific tasks. **Pandas** is the name of one of the most common Python libraries. It contains functions and code used to clean up data and prepare it for analysis as well as functions and code for conducting data analysis. We'll be using Pandas and other Python libraries.
+
+A **dataframe** is a tool used in Pandas to organize data into columns and rows and then perform operations on that data. Think of it as a powerful spreadsheet. Unlike a spreadsheet, a dataframe can be used with very large sets of data, also known as big data.
+
+### Exercise 2.6.1 Create a dataframe ###
+
+In this exercise, we'll make up some data, add it to a dataframe, perform some simple operations on it, and print the results to our screen.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-1-1.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-1-2.png)
+![](http://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-1-3.png)
+
+Not only do we see the average of the numbers in the  distance column (0.5285714285714286), we can also see that the information being returned is a float (a number with decimal points). The letters "np" at the beginning refer to the library NumPy, which is a sublibrary of the Pandas library.
+
+Notice that it was easy to type in a small set of data above, but that it would become cumbersome to type in a large set of data. Because dataframes can be used to analyze large data sets (some so large that they may be so big they won't fit on a single computer), large data files can be imported into a dataframe. The data sets we'll use in class are large, but not so large that they can't be accomodated on a single computer.
+
+There are several ways to import data into a Python Pandas dataframe:
+
+* upload a date file to the Colab temporary files,
+* Allow Colab to access data files in your Google drive,
+* read data files from a web page.
+
+We'll practice each one below.
+
+### Exercise 2.6.2 Create a dataframe from temporary Colab files ###
+
+In this example, you'll upload an existing data file to the temporary Colab folder from your local machine, create a dataframe, save the dataframe to a file, and return the new file to your local machine. **Important** Remember that none of the files you add to the temporary Colab folder will be saved after then end of your session so you must download them before you end the session.
+
+Watch [this short step-by-step video](https://youtu.be/5zFQuBlssOM) then try it yourself using the code below.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-2-1.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-2-2.png)
+
+
