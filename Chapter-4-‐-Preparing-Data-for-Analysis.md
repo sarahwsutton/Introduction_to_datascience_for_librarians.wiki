@@ -73,3 +73,50 @@ The result shows that there are 3 missing values in our dataframe and that they'
 Next we need to know which rows the missing values are in.
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-11.png)
+
+The results show values in rows 8, 9, and 21 of the MaxTemp column are "NaN," in many programming languages including Python, NaN stands for not a number. In this case, Python is telling us that rows 8, 9, and 21 contain missing values.
+
+How to handle missing values depends on your data, what you know about your data, what manipulations you're going to do to it in your analysis, and how much data you have. In this case, because we have a column for AvgTemp and MinTemp, we could calculate the missing MaxTemp values.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-12.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-13.png)
+
+Note that the image above doesn't include all output, it is just a screenshot.
+
+We can see that there are now values for MaxTemp in rows 8, 9, and 21. Just for fun, we could double check the calculations for the MaxTemp in row 21:
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-14.png)
+
+Sure enough, if we look back at the full dataframe, 84.6 is the MaxTemp for row 21.
+
+If we were unable to calculate the missing values, another alternative would be to delete those rows with missing values using the code below.
+
+**Note** that if you ran the code block above, you will have no rows to delete because we just filled them in. The code for removing rows with missing values is provided below so that you can refer back to it as needed.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-15.png)
+
+The next step in data cleansing is to standardize the formatting of our variable values. We can see by looking at our df that all the columns appear to be numbers. But you should remember that in Python there are several different data types that can appear as numbers, and that some types of data analyses require a specific numerical data type. Let's assume that we want all our data to be of the type "float," that is, a number with decimal points. First, we'll check the object type in each column of our df.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-16.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-18.png)
+
+The results displayed tell us that the values in the AvgTemp column are floats, and the values in the MinTemp column are integers, which is good. But the values in the other columns are objects, which won't work if we want to perform mathematical calculations on them. So, we'll convert them to floats.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-19.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-20.png)
+
+Great, now the values in all our colums are either integers or floats (those columns where all the numbers were whole numbers were converted to integers instead of floats).
+
+We're ready to look for outliers. Remember that outliers may represent incorrect data. There are several ways to check data for outliers and the method used depends on the data and its context. In this case we'll use a simple method: plotting each column over time.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-21.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-22.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-23.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-24.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-25.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-26.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-27.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-28.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-29.png)
+
+
