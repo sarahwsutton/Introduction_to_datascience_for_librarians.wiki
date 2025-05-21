@@ -171,6 +171,8 @@ We'll practice each one below.
 
 In this example, you'll upload an existing data file to the temporary Colab folder from your local machine, create a dataframe, save the dataframe to a file, and return the new file to your local machine. **Important** Remember that none of the files you add to the temporary Colab folder will be saved after then end of your session so you must download them before you end the session.
 
+Download the file: [Emporia_daily_temps_10_24.csv](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Emporia_daily_temps_10_24%20(1).csv)
+
 Watch [this short step-by-step video](https://youtu.be/5zFQuBlssOM) then try it yourself using the code below.
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-2-1.png)
@@ -178,7 +180,7 @@ Watch [this short step-by-step video](https://youtu.be/5zFQuBlssOM) then try it 
 
 ### Exercise 2.6.3 Create a dataframe from a file on your Google drive ###
 
-In this example you'll use a file stored on your Google drive to create a dataframe, save the dataframe to a file, and return the new file to your Google drive.
+In this example you'll use a file stored on your Google drive to create a dataframe, save the dataframe to a file, and return the new file to your Google drive. Use the file, Emporia_daily_temps_10_24.csv, that you downloaded in the previous exercise. This time, upload it to your Google drive before continuing with this exercise.
 
 Watch [this short step-by-step video](https://youtu.be/lx40nVRdcEE) then try it yourself using the code below.
 
