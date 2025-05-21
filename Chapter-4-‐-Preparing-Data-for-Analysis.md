@@ -38,3 +38,38 @@ For this simple data cleansing exercise, we'll use the weather data for Emporia 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-1.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-2.png)
+
+Notice the first column in the dataframe, this column is called the index although that label doesn't appear at the top of the column. It contains a unique numerical label for each row of the dataframe. No matter how we might sort this dataframe, the row number "goes with" the row it is first assigned to.
+
+Also notice that the first row is numbered "0." This is a Python convention. It's important to be aware of this when we start counting the total number of rows in our dataframe.
+
+Let's check to see how many rows are in our dataframe.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-3.png)
+
+Notice the the 32 rows is correct because we know that October has 31 days and we see that the first row below the column names contains some text. This happened because the .csv file we loaded into our dataframe had two rows of column labels. It means that we have one row for weather data for each of the 31 days in October plus that extra row of text.
+
+This is the first thing we're going to clean up in our dataframe. We'll do that by giving our columns more understandable labels and getting rid of that extra row of text.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-4.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-5.png)
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-6.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-7.png)
+
+Great! Now we have 31 rows!
+
+Now we can start working through the steps described earlier in this chapter for cleansing data. First up is checking for duplicates. In this case, we're looking at weather data for each of the 31 days in October 2024. That tells us that the column that has to be checked for duplicates is column called "Oct."
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-8.png)
+
+Great, no duplicates! Next, we'll look for missing data in our dataframe.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-9.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-10.png)
+
+The result shows that there are 3 missing values in our dataframe and that they're all in the column "MaxTemp."
+
+Next we need to know which rows the missing values are in.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-11.png)
