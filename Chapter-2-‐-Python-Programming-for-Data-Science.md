@@ -1,6 +1,6 @@
 ### 2.1 Introduction ###
 
-This chapter includes example code snippets and code exercises. This version of the chapter includes images of the code snippets and coding exercises paired with images of their expected outputs. Readers are encouraged to download the [interactive (.ipynb) version of this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter%202.ipynb) then open it using Google Colab as is described below. To use the interactive file, click on the link then use the download icon as pictured in Figure 2.1.1 below to download a copy of the interactive file to your local machine. 
+This chapter includes example code snippets and code exercises. This version of the chapter includes images of the code snippets and coding exercises paired with images of their expected outputs. Readers are encouraged to download the [interactive (.ipynb) version of this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter%202%20(Homework).ipynb) then open it using Google Colab as is described below. To use the interactive file, click on the link then use the download icon as pictured in Figure 2.1.1 below to download a copy of the interactive file to your local machine. 
 
 #### Figure 2.1.1 GitHub file download link
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/DownloadFile.png)
