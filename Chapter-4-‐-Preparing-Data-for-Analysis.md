@@ -119,4 +119,17 @@ We're ready to look for outliers. Remember that outliers may represent incorrect
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-28.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/4-29.png)
 
+The hard part about looking for outliers in this way is that we have to look closely for values that don't make sense in their context. We can see that there are some moderately large fluctuations in our weather metrics. For instance, the average temperatures (AvgTemp) fluctuated between slightly above 75 degrees and slightly below 40 degrees. These are big fluctuations, but they're reasonable for Emporia in October. On the other hand, there might be an outlier in the maximum temperatures (MaxTemp) for October 31 when the value entered is 157. That's not only an outlier but also probably an error since there's very little chance that the temperature in Emporia actually reached 157 degrees. The same may be true for the maximum wind speed on Ocobter 14. There again the value isn't just very different from the rest of the maximum wind speeds recorded, it's also almost impossible that the wind reached a speed of 70 miles per hour.
+
+There are several other, more effective and efficient ways to look for outliers in numerical data, but they require a more complex understanding of statistial calculations than is assumed of readers of this introductory text book. As we move into data analysis, if we need them, code and brief explainations for non-experts will be provided.
+
+### 4.4 Conclusion
+
+In this chapter we learned about the importance of preparing data for analaysis. Cleansing data "refers to the process of identifying errors, anomalies, and inconsistencies in the dataset" (Amit, 2024) and transforming data "refers to formatting, restructuring, and modifying the original data to a more suitable or recommeneded format" (Amit, 2024). Performing these operations helps us not only to become familiar with our data but also to know that our data are appropriate for the analyses we wish to perform in order to answer our research questions. This knowledge can be very helpful in the data collection process because it prevents us from spending a lot of effort to collect or obtain data on which we are unable to perform the analyses necessary for answering our research questions.
+
+### References
+
+Amit, P. (2024, February 13). Data cleaning in data science: Process, benefits and tools. UpGrad Knowledge Hut. https://www.knowledgehut.com/blog/data-science/data-cleaning
+
+Sarih, H., Tchangani, A. P., Medjaher, K., & Pere, E. (2019). Data preparation and preprocessing for broadcast systems monitoring in PHM framework. 2019 6th International Conference on Control, Decision and Information Technologies (CoDIT), 1444–1449. https://doi.org/10.1109/codit.2019.8820370
 
