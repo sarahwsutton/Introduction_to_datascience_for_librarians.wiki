@@ -176,4 +176,29 @@ Watch [this short step-by-step video](https://youtu.be/5zFQuBlssOM) then try it 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-2-1.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-2-2.png)
 
+### Exercise 2.6.3 Create a dataframe from a file on your Google drive ###
+
+In this example you'll use a file stored on your Google drive to create a dataframe, save the dataframe to a file, and return the new file to your Google drive.
+
+Watch [this short step-by-step video](https://youtu.be/lx40nVRdcEE) then try it yourself using the code below.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-3-1.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-3-2.png)
+
+### Exercise 2.6.4 Create a dataframe from a file on a web page ###
+
+In this example you'll use a file stored on a web page to create a dataframe, save the dataframe to a file, and return the new file to your Google drive. The web page we're using in this example is [https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/county/time-series](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/county/time-series) where we'll find weather data for Emporia, KS.
+
+Watch [this short step-by-step video](https://youtu.be/z6-ZLKOCdo8) then try it yourself using the code below.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-4.png)
+
+### 2.7 Conclusion ###
+
+In this chapter you've learned how to get started using the Python programming language in Google Colab. Remember that Python is a language just like English. While English is used for communication between people, Python is used for communication between people and machines. Like English, Python has it's own "grammatical" rules and structures. In English it's important to know how to structure a sentence correctly in order to clearly convey your message to another person. In Python the same thing occurs. If you don't follow the rules correctly, you're message may become garbled and you'll often receive an error instead of the output you were hoping for.
+
+You've learned about the structure of the Python language and you've learned some very basic Python commands and code. You also had a chance to practice some of what you learned. You'll be applying what you learned and building on it throughout the rest of this book.
+
+Continue on to [Chapter 3: Data and Data Management](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-3:-Data-and-Data-Management)
+
 
