@@ -118,6 +118,49 @@ Now we'll add the index as a second column because it contains the abbreviation 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-22.png)
 
+Instead of "Index" and "0", let's change our column (variable) names to 'Name' and 'Value'.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-23.png)
+
+Now we want to replace the data labels (e.g. C16001_038MA) with more human readable labels so  we create a df where the name column has the variable code and the label column has the human readable variable name.
+
+Since I have the data labels in a .csv file, I can create a data frame containing them.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-24.png)
+
+Notice that in the census_df_transposed data frame, some of the values in the Name column include an A at the end. Because of that, they won't match identically with the values in the Name column in the C16001_metadata data frame. So we will remove those ending As.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-25.png)
+
+Also notice that the first column in C16001_metadata is "Column Name". This two words with a space will cause problems as we go on, so we will change it to ColumnName.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-26.png)
+
+Now we are ready to add a column to census_df_transposed for the descriptions of the data points. This block of code takes each value in the Name column of the census_df_transposed data frame and looks for it in the Name column of the C16001_metadata data frame. When a match is found, the corresponding value in the Label column of the C16001_metadata data frame is added to a new column in the census_df_transposed dataframe.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-27.png)
+
+Now let's shorten the values in the Label column of census_df_transpose data frame to make it a little bit more readable. We'll remove the leading characters that are all the same, Estimate!!Total:!! and replace them with E- and we'll remove the Margin of Error!!Total:!! and replace it with M-.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-29.png)
+
+For our purpose, to list in numerical order from highest to lowest the languages spoken at home by families in St Louis City who don't speak English well, the only rows from census_df_transpose that we need are those where the Label column
+
+* contains the phrase '!!Speak English less than very well', and
+* contains the characters 'E-'
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-30.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-31.png)
+
+Now we can remove those rows that contain None in the Value column and then sort the rest from highest to lowest on the Value column.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-32.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-33.png)
+
+Now we can see that the language most often spoken at home by those who speak English less than very well is Spanish. In fact, according to this data, there are 2,895 people in this category in the St Louis Public Library's service population. The next largest group is those who speak Veitnamese at home. There are 1,080 of them. This information will be very useful to support our proposal for funding a new library collection to support these potential patrons. There is a bit more cleaning up to do with this table and we'd like to create a visualization of it as well. That will be covered in Chapter 6 on visualizing data.
+
+
+
 
 
 
