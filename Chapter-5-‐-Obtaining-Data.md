@@ -10,3 +10,22 @@ In the first section of this chapter, we will follow a scenario created by Lin a
 
 In the second section of the chapter we'll learn to use existing data from the U.S. Census. But rather than then collecting data about unemployment rates among adults in the library's service population to learn about downloading Census data (as Lin and Scott do), we will collect data about languages spoken in the homes of children in K-12 public schools in order to plan a collection of new library materials in those languages.
 
+### 5.2 Web Scraping
+
+Web scraping is literally asking your computer to scrape data from an existing web site. The process is used to obtain a large amount of data in an efficient way and then organize the data for some purpose. The purpose may or may not be to directly answer a reseach question. For example, you might want to scrape book reviews from amazon.com to support collection development.
+
+In the scenario we're exploring in this chapter, we're preparing a proposal to request additional funding for a new library program for parents of children in public schools whose primary language spoken at home is not English. We want to share our proposal with all members of the city's board of aldermen (similar to city councils in other places) so we will need to collect their email addresses. Given that there are only 15 alderman for the city of St Louis, we could go to their public facing web pages and download them one by one. But it would be more efficient to simply scrape the data from that web page and then organize that data into a useable format. Learning to do this now will allow us to have a technique in our data science tool kits for next time, when there may be hundreds of pieces of data to be collected.
+
+Web scraping requires programming skill that is more complex than what is taught in chapter 2 of this book. Chapter 2 was meant to provide you with enough knowledge to read simple Python code, but not enough to write code for web scraping. Web scraping also requires some understanding of HTML (hyper-text markup language), which is also beyond the scope of this book. So, all of the code for web scraping will be provided and explained here. The reader is encouraged to download **this chapter in its .ipynb form** and run all of the code for themselves. You might even feel confident enough at the end to try it on another web page!
+
+The URL to the web page where a list of aldermen for St Louis wards has changed since the Lin and Scott book was published. Since a plan for redistricting has been accomplished (https://www.stlouis-mo.gov/government/departments/aldermen/redistricting/redistricting-2021.cfm), reducing the number of wards from 28 to 14. The current list of 14 aldermen representing the new wards here: https://www.stlouis-mo.gov/government/departments/aldermen/representation/index.cfm.
+
+We begin by importing the Python script libraries we'll use for web scraping and manipulating the data scraped into a useful form. We're going to use a library you may remember from chapter 2, Pandas, and a couple of new libraries: Requests, BeautifulSoup, and Regular Expressions.
+
+The methods in the **Requests library** are used in Python to interact with code written in hyper-text markup language, HTML, which is the language in which many web pages are written. It is particularly useful for fetching data from web pages into Python IDEs. RealPython's [Guide to the Requests Library](https://realpython.com/python-requests/) is a good place to start learning more about it.
+
+**BeautifulSoup** "is a Python package for parsing HTML and XML documents, including those with malformed markup" ("BeautifulSoup, HTML Parser," 2025). The [BeautifulSoup documentation](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) is a good place to learn more about how it works.
+
+**Regular expressions** or regex, are "a sequence of symbols and characters expressing a string or pattern to be searched for within a longer piece of text" ("Regular expressions," 2025). Geeks for Geeks has a very nice tutorial about [how to use regular expressions](https://www.geeksforgeeks.org/write-regular-expressions/).
+
+
