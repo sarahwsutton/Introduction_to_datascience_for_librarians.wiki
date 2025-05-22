@@ -28,4 +28,74 @@ The methods in the **Requests library** are used in Python to interact with code
 
 **Regular expressions** or regex, are "a sequence of symbols and characters expressing a string or pattern to be searched for within a longer piece of text" ("Regular expressions," 2025). Geeks for Geeks has a very nice tutorial about [how to use regular expressions](https://www.geeksforgeeks.org/write-regular-expressions/).
 
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-1.png)
+
+Next, we will ontain the html code from the web page we want to scrape, in this case, the list of aldermen to 2024-25 from the page https://www.stlouis-mo.gov/government/departments/aldermen/representation/index.cfm . This creates a Python object in our Colab session that contains the html data from the web page. We're naming that object "html."
+
+Don't worry if you can't read the output from this action. Remember that html is a language used mainly for communication between computers. Also notice that the output is lengthy. There is an icon at the top left of the output box where you can hide lengthy output if necessary. Hiding lengthy output sometimes makes maneuvering in the notebook easier.
+
+Also notice that in the web version of this chapter I have shortened included in images only part of the full output for the sake of readability.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-2.png)
+
+Now that we've got the html code from the URL, we'll use commands from BeautifulSoup to extract the data we need, that is the aldermen's names and email addresses, from the rest of the html data.
+
+The first thing BeautifulSoup does is create an object called 'soup' that contains the html code from the page we just scraped. This process is sometimes referred to as "parsing the data."
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-3.png)
+
+Using some simple commands from the BeautifulSoup library we can look at parts of the html code and isolate the data we need.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-4.png)
+
+The results still aren't very human readable, even if you are familiar with html. But, if we separate out some of the results piece by piece using BeautifulSoup commands, we can begin to recognize some parts of the web page. Below we'll ask for just the title of the web page we scraped.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-5.png)
+
+Notice that in the output the html code is slightly more readable. In this case, the title that appears on the web page, "Aldermen Serving During the 2025-2026 Session," is preceded by the word "title" enclosed by the greater than and the less than symbols and followed by the text "/title" enclosed by the same symbols. That combination of symbols and characters communicates to the computer: here is where the title starts, here is the actual title, and here is where the title ends.
+
+This is the basis for the html coding language: instructions to the computer are enclosed between the "<" and ">" symbols. These are called "html tags." There's often, but not always, a beginning tag and an ending tag. Knowing this, we can begin to use those tags to parse out the data we want from the html code. We'll start by looking for a couple other small chunks.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-6.png)
+
+We find it in the h4 tag. Again using BeautifulSoup methods we can isolate and refine exactly the data we want by specifying the html tag with the h4 tag that we want.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-7.png)
+
+To retrieve all of the text from each h4 tag, we use the BeautifulSoul method .select.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-8.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-9.png)
+
+At this point we can combine our lists of aldermen names with the URLs that point to their contact information into a data frame using functions and commands from the Pandas library.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-10.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-11.png)
+
+We'll use the URLs in our dataframe to obtain the aldermen's email addresses, but first, let's add their wards to the data frame.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-12.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-13.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-14.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-15.png)
+
+The last step is to obtain the aldermen's email addresses from their profile web pages. From each page we need the value of the a tag that contains href=mailto:
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-16.png)
+
+Now that we have our data cleaned and organized in a dataframe, it's probably a good idea to export our dataframe so that we can call it up whenever we need it, rather having to re-process it. Below is the code for saving the dataframe called aldermen-df into a .csv file. If you are exporting to the Colab temporary file storage, don't forget to download the file before leaving Colab.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-17.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
