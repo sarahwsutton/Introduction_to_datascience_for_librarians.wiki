@@ -87,6 +87,40 @@ Now that we have our data cleaned and organized in a dataframe, it's probably a 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-17.png)
 
+### 5.3 U.S. Census data
+
+ According to the Census Bureau's web site, "Census data covers dozen of topics across 130+ surveys and programs. Get in the weeds with more than 2.5 million tables of raw data, maps, profiles, and more" (Census, 2025). It is so large that, again, teaching its use is beyond the scope of this book. But it is a treasure trove of data describing U.S. citizens that is often broken down geographically, which makes it an extremely useful tool for libraries wishing to learn more about their populations.
+
+To illustrate this, we will continue using our learning scenario in this section. Recall that in this scenario, you were asked to imagine that you are a librarian working in the St Louis Public library. You've been asked to prepare a proposal for presentation to the aldermen on the city council. In the proposal, the library is asking for additional funding for a new library program supporting the people in St Louis who speak a language other than English at home in order to plan a collection of new library materials in those languages.`Specifially, we now want to know what those languages are and how many people speak them. We need a table of the top non-English languages spoken at home by those speak english less than very well (that's table C16001 of the ACS).
+
+Using the Census website, [data.census.gov](https://data.census.gov/) we can find the name of the Census table that contains the data we're looking for. It's table C16001, Lanuage Spoken at Home for the Population 5 years and Over. Using the tools at data.census.gove, we are able to narrow the data in table C16001 to the city of St Louis (see footnote below). 
+
+---
+*Footnote:* The results of that process can be downloaded from the site, https://data.census.gov/table/ACSDT1Y2021.C16001?g=050XX00US29510, but the aim of this chapter and section is to learn to obtain that data using Python. We will use the site only for reference.
+
+#### Obtain the data
+
+The first step, in the code block below, is to use Python to obtain the data from the Census site  and use it to create a data frame called census_df.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-18.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-19.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-20.png)
+
+#### Clean and Transform the Data
+
+We practiced cleaning and transforming data in Chapter 2. In this section we will apply the same ideas to making our data frame of data more easy to read.
+
+First, we see that our data frame contains one row with 155 columns. We'd like to have the 155 data points in a single row rather than 155 columns so we'll transpose it.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-21.png)
+
+Now we'll add the index as a second column because it contains the abbreviation for the description of each data point.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-22.png)
+
+
+
+
 
 
 
