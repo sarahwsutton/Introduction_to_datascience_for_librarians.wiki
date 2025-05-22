@@ -133,3 +133,5 @@ Amit, P. (2024, February 13). Data cleaning in data science: Process, benefits a
 
 Sarih, H., Tchangani, A. P., Medjaher, K., & Pere, E. (2019). Data preparation and preprocessing for broadcast systems monitoring in PHM framework. 2019 6th International Conference on Control, Decision and Information Technologies (CoDIT), 1444–1449. https://doi.org/10.1109/codit.2019.8820370
 
+Continue on to [Chapter 5 - Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
+
