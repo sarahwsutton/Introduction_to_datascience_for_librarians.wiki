@@ -55,7 +55,7 @@ These are three of the primary "families" of plots available in seaborn.
 * displot is used for showing distributions of data
 * catplot is used for plotting categorical data The plot types that fall under each of these can be expected to share some underlying code and accept similar arguments. As the documentation puts it, "similar functions for similar tasks."
 
-###**Importing libraries and tools into Colab**
+### **Importing libraries and tools into Colab**
 
 Seaborn provides a sensible means for creating matplotlib graphics, and the defaults tend to be more aesthetically pleasing with less effort. It can still be useful to directly access matplotlib features and styles, so in addition to Seaborn we will be importing parts of matplotlib.
 
@@ -103,7 +103,7 @@ Finally, let's change the color of the bars and the font inside each bar.
 
 Finally, we'll need to export the chart so we can use in our presentation. 
 
-![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/6-14.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/6-15.png)
 
 Before closing your Colab session, be sure that your .png file is in your Google drive if that's where you saved it or than you download it to your own machine if you saved it in the Colab temporary session files.
 
