@@ -159,7 +159,11 @@ Now we can remove those rows that contain None in the Value column and then sort
 
 Now we can see that the language most often spoken at home by those who speak English less than very well is Spanish. In fact, according to this data, there are 2,895 people in this category in the St Louis Public Library's service population. The next largest group is those who speak Veitnamese at home. There are 1,080 of them. This information will be very useful to support our proposal for funding a new library collection to support these potential patrons. There is a bit more cleaning up to do with this table and we'd like to create a visualization of it as well. That will be covered in Chapter 6 on visualizing data.
 
+Let's not forget to save our clean data to a .csv file so we do not have to go through the whole process of obtaining and cleaning it again the next time we want to use it (which will be in Chapter 6).
 
+If you save your files to your temporary Colab session files, remember that you must also download them from your session files to your local machine. Below, I'm saving the file to my ESU Google drive.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-34.png)
 
 
 
