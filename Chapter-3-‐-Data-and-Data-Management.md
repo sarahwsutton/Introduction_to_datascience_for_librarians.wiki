@@ -26,7 +26,7 @@ There is human subjects research training available from a variety of sources in
 
 Some research data pertaining to humans does not require IRB approval, that includes existing data sets such as U.S. Census data, which we will use in some of the exercizes in this book. U.S. Census data is freely available. Sources of existing data, from human subjects and other kinds of data, are the subject of the next section.
 
-## 3.3 Sources of existing data
+### 3.3 Sources of existing data
 
 Over the past few decades, as increases in computer storage and decreases in the cost of that storage occured, it has become more and more common for researchers to archive their raw data and, in some cases, make it available to other researchers. In fact, in some cases, grant funding agencies may require that research data from a funded research project be archived and shared. In other cases, data that are collected by a government agency, such as the weather data used in Chapter 2, are made freely available. College and university libraries are often responsible for maintaining archives of raw data sets created by the institutional scholars and researchers they support as part of their institutional repositories. In all cases of existing data sets, special care is taken by researchers and by those responsible for maintaining the repositories and archives storing the data to remove any trace of information that might personally identify individual human subjects of research.
 
