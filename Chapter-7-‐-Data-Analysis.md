@@ -4,13 +4,15 @@ Data analysis refers to manipulating a set of data in some way in order to answe
 
 ### Numeric data analysis
 
-The analysis of numeric, that is quantitative, data often makes use of the branch of mathematics known as statistics. Because there are entire courses and entire degrees in statistics and because this textbook assumes no prior mathematical or statistical knowledge, coverage of numeric data analysis here will necessarily be broad and shallow. The hope being that it will inspire a desire for additional leaning in the reader. Having said that, in this section we will cover some of the basic assumptions and approaches to statistics.
+The analysis of numeric data, that is quantitative data, often makes use of the branch of mathematics known as statistics. Because there are entire courses and entire degrees in statistics and because this textbook assumes no prior mathematical or statistical knowledge, coverage of numeric data analysis here will necessarily be broad and shallow. The hope being that it will inspire a desire for additional leaning in the reader. Having said that, in this section we will cover some of the basic assumptions and approaches to statistics.
 
-Numeric data 
- = statistics, beyond our scope for the most part because you need to know enough about statistics to 
-> * one of the most basic assumption of which is that, whatever you're measuring, when the measurements are different enough from what would happen by chance, there's reason to believe that there is a relationship 
-> * another, almost as important, is that just because there's reason to believe a relationship exists doesn't mean that the relationship is causal
-> * descriptive v. inferential
+One of the most basic assumptions of statistics is that something is being measured or counted. It could be test scores or temperatures or the number of cats with six toes in Key West, FL. No matter what is being measured, when the measurements differ enough from what would happen by chance, statistics tells us that there is reason to believe that there is a relationship between or among the things that are being measured.  For instance, if test scores for a group of students that received a special lesson are higher than the scores of students who did not receive the special lesson, then, everything else being equal, there may be reason to believe that there is a relationship between the special lesson and higher test scores. Often, more statistical may be used to verify and/or quantify the relationship. 
+
+But, another of the most basic assumptions of statistics is that just because there is reason to believe that a relationship exists does not mean that the relationship is causal. That is, just because the number of cats with six toes in Key West, FL rose between 2000 and 2025 and the price of eggs rose between 2000 and 2025 does not mean that the the number of cats with six toes in Key West, FL **caused** the price of eggs to rise.
+
+There are two very basic types of statistical analysis that are commonly done on numeric data: descriptive analysis and inferential analysis. 
+
+
 * Textual data analysis, possible on large scale since the advent of cheap storage
 Influence of chat bots / AI: AI (large language models, natural language processing, machine learning ARE artificial intelligence).
 * Use of text-based data and copyright (proprietary library databases; analyzing HathiTrust data without viewing it)
