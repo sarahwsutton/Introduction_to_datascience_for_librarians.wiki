@@ -1,3 +1,6 @@
+## 7.1 Introduction
+
+Data analysis refers to manipulating a set of data in some way in order to answer a research question. In the research data life-cycle, analysis happens about mid-way through the process after planning, collection, cleaning, and, perhaps, initial visualization. Remember that we noted in chapter 
 
 * Deductive & inductive analyses
 * Numeric data analysis = statistics, beyond our scope for the most part because you need to know enough about statistics to 
@@ -11,3 +14,6 @@ Influence of chat bots / AI: AI (large language models, natural language process
 > * numeric: changes in language spoken at home over time
 > * textual: sentiment w/r/t library spending & new programs
  
+## References
+
+365 Data Science. (2025). What is a distribution in statistics? Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
