@@ -12,6 +12,9 @@ But, another of the most basic assumptions of statistics is that just because th
 
 There are two very basic types of statistical analysis that are commonly done on numeric data: descriptive analysis and inferential analysis. 
 
+Inferential statistical analysis is used to make inferences, that is to draw conclusions, based on the chance that (probability of) a particular result is almost impossible. We say "almost impossible" because what is being measured is usually a representative group of the things to be measured rather than all of the things in existence. This is because it is rarely cost effective to measure all of the things in existence. If you've read a journal article reporting on research that used inferential statistics you may have seen those results reported with an "alpha" of 0.05 or 0.01. The alpha figure tells you how close the chances are that the result being reported could have happened just by chance (rather than being caused by something). For example, if the alpha for the test scores example given above was 0.01, you could say that the likelihood  that one group of students got higher test scores than the other *just by chance* is very small, only 1%. That also means that, everything else being equal, there is a 99% likelihood that it was the special lesson and not just chance that caused the higher test scores.
+
+
 
 * Textual data analysis, possible on large scale since the advent of cheap storage
 Influence of chat bots / AI: AI (large language models, natural language processing, machine learning ARE artificial intelligence).
