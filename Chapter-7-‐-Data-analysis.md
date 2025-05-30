@@ -1,6 +1,6 @@
 ## 7.1 Introduction
 
-Data analysis refers to manipulating a set of data in some way in order to answer a research question. In the research data life-cycle, analysis happens about mid-way through the process after planning, collection, cleaning, and, perhaps, initial visualization. Remember that we noted in chapter 
+Data analysis refers to manipulating a set of data in some way in order to answer a research question. In the research data life-cycle, analysis happens about mid-way through the process after planning, collection, cleaning, and, perhaps, initial visualization. Remember that we noted in chapter 4 that cleaning data in preparation for analysis is often the most time consuming part the work of a data scientist. In large part, this is because data are messy. But it is also because data analysis is very carefully planned at the start of a research project. Along with identifying a research problem and question(s), at the start of a research project the researcher will have identified what kind(s) of data will be used to answer their research questions and how that data will be used. 
 
 * Deductive & inductive analyses
 * Numeric data analysis = statistics, beyond our scope for the most part because you need to know enough about statistics to 
