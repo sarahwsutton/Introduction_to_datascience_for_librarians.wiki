@@ -51,8 +51,21 @@ In this exercise we'll use sentiment analysis to examine a current, library-cent
 
 It is important to bear in mind that this analysis is not without bias. While it claims to be independent and non-partisan in its reporting, the New York Times editorial endorsements and overall coverage often reflect a left-leaning perspective. It was selected for this exercise because of the relative ease with which its content can be gathered for analysis.
 
-Start by downloading the Python libraries we'll need.
+Start by downloading the Python libraries we'll need. Most of them we have used in earlier chapters but a couple are new.
 
+* Time includes functions that allow us to set the speed with which requests are sent and results returned so that we do not overload the server whose content we are obtaining.
+
+* JSON stands for JavaScript Object Notation and is a lightweight format for storing and transporting data. JSON is often used when data is sent from a server to a web page (Python Cheat Sheet, n.d.).
+
+* NLTK stands for Natural Language Toolkit, "NLTK is a leading platform for building Python programs to work with human language data" (Natural Language Toolkit, 2024). It contains several sub-libraries that we'll use including that we'll use:
+
+>* tokenize, which we'll use to clean up the text we obtain,
+
+>* corpus, which contains a set of stopwords, that is words whose meaning is not useful in determining sentiment such as "a", "the", "and", and so on,
+
+>* Vader sentiment is a "lexicon", a repository of words and relationships between words used to help computers make sense of human language. There are multiple lexicons available for this purpose, Vader is one of the more popular lexicons. 
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-2.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-3.png)
 
 
 ## Summary
