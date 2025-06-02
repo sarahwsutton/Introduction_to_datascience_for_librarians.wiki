@@ -18,7 +18,30 @@ The other basic type of statistics that we often run into are descriptive statis
 
 ### 7.3 Textual data analysis
 
-, possible on large scale since the advent of cheap storage
+Until quite recently, textual data analysis was associated with qualitative data analysis, which meant "analysing the subjective meaning or the social production of issues, events, or practices by collecting non-standardized data and analysing texts and images (Flick, 2022). With the advent of dramatically lower costs for massive data storage combined with machine learning came the ability to use computers to analyze textual data. In this context, massive data refers not only to more data than can be store in a spreadsheet but also more data than can be stored on a single computer, petabytes, exabytes, zettabytes, and yottabytes of data. Figure 7.1 depicts a table that should give you some idea of what those amounts of data mean. This is more data than a human could possibly analyze. Being able to store such massive amounts of data lead directly to being able to analyze these data using computers.
+
+Figure 7.1 Examples of Data Volumes
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-1.png)
+Source: Nasa. (n.d.). Data volume units. https://mynasadata.larc.nasa.gov/print/pdf/node/273#:~:text=Peta%2D%20means%201%2C000%2C000%2C000%2C000%2C000;%20a%20Petabyte,a%20Yottabyte%20is%201%2C000%20Zettabytes 
+
+From the fields of computer science, information science, statistics, and linguistics developed text-mining, natural language processing, and machine learning. All three are closely related in both their development and use. Text mining leverages natural language processing techniques to analyze and understand unstructured text data, and then uses machine learning algorithms to extract valuable insights, such as identifying patterns, relationships, and meaning from the text. Before we can talk about how to use them, we need to define them. 
+
+* Natural language processing (NLP) is a specific area within ML that focuses on enabling computers to process and understand human language. NLP techniques are crucial for text mining because they allow computers to extract meaningful information from text (IBM, 2025). 
+
+* Machine learning (ML) is a broad field of artificial intelligence (AI) that allows computers to learn from data without being explicitly programmed. It involves using algorithms to identify patterns, make predictions, and automate tasks (Google Cloud, n.d.).
+
+* Text mining applies NLP techniques and ML algorithms to extract knowledge and insights from unstructured text data. It's essentially a data analysis approach that focuses on textual data (IBM, 2023).
+
+We also need to define the term algorithm. An algorithm in this context means a precise set of instructions used by a computer to solve a problem or perform a calculation ("Algorithm," 2025). Algorithms are powerful and they used for some things you may be familiar with but, perhaps, had not thought about. Algorithms are used to determine the order in which database search results are presented. Consider the last time you searched *Library and Information Science Source,* what order were your search presented in? You might answer, in order of their relevance to my search terms. That's correct, but how did the EbscoHost platform decide what was more relevant and what was less relevant? The answer is we don't know specifically, both because EbscoHost, like Google, does not share the specifics of their algorithms, but also because EbscoHost allows the libraries that subscribe to their databases to make some (not all) of the decisions about relevance.
+
+
+ 
+
+
+
+
+
 Influence of chat bots / AI: AI (large language models, natural language processing, machine learning ARE artificial intelligence).
 * Use of text-based data and copyright (proprietary library databases; analyzing HathiTrust data without viewing it)
 * https://aws.amazon.com/what-is/sentiment-analysis/#:~:text=A%20sentiment%20analysis%20system%20helps,customers%20associate%20with%20negative%20sentiment. 
@@ -28,4 +51,14 @@ Influence of chat bots / AI: AI (large language models, natural language process
  
 ## References
 
-365 Data Science. (2025). What is a distribution in statistics? Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
+365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
+
+Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing.
+
+Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
+
+Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
+
+IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
+
+IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
