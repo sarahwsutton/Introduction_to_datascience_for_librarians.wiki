@@ -14,7 +14,12 @@ There are two very basic types of statistical analysis that are commonly done on
 
 Inferential statistical analysis is used to make inferences, that is to draw conclusions, based on the chance that (probability of) a particular result is almost impossible. We say "almost impossible" because what is being measured is usually a representative group of the things to be measured rather than all of the things in existence. This is because it is rarely cost effective to measure all of the things in existence. If you've read a journal article reporting on research that used inferential statistics you may have seen those results reported with an "alpha" of 0.05 or 0.01. The alpha figure tells you how close the chances are that the result being reported could have happened just by chance (rather than being caused by something). For example, if the alpha for the test scores example given above was 0.01, you could say that the likelihood  that one group of students got higher test scores than the other *just by chance* is very small, only 1%. That also means that, everything else being equal, there is a 99% likelihood that it was the special lesson and not just chance that caused the higher test scores.
 
-The other basic type of statistics that we often run into are descriptive statistics. Descriptive analysis of numeric data is used to describe the data, that is, to describe the characteristics of the thing that is being measured. Descriptive methods are related to inferential methods in that descriptive methods may be used to determine whether a group of things being measured for a research study (called a sample) is representative of the entire are close enough the the measurements from the entire 
+The other basic type of statistics that we often run into are descriptive statistics. Descriptive analysis of numeric data is used to describe the data, that is, to describe the characteristics of the thing that is being measured. Descriptive methods are related to inferential methods. For example, they may be used to determine whether a group of things (say pencils used in a single classroom) being measured for a research study is representative of all of the things in existence (that is, all of the pencils in the world). The group of things in the study is called the sample and all of things in existence is called the population. Similarity between sample and population are important if the researcher wants to be able to say the results of studying the sample can be extrapolated to the entire population.
+
+Descriptive statistics are also used to summarize a set of data and so can be a result in and of themselves. In chapter 5 we obtained some data from the U.S. Census about the languages spoken in homes in St. Louis city. In cleaning and preparing that data, we summarized the data in a data frame with 155 rows into a table with 13 rows. We stopped with that 13-row table because we had answered the research questions which languages are spoken in the homes where English is spoken less than very well. In that case, descriptive statistics were sufficient to answer our question.
+
+Care should be taken when using descriptive statistics. In the exercise in Chapter 5, as part of our data cleansing we removed rows that contained "margin of error" and kept only the rows that contained estimated number households in which each language was spoken. Margin of error represents the amounts that the estimates might be in error. For instance, in the data from Chapter 5 the estimate for the number of homes in which only English was spoken was 254,492 and the margin of error for that estimate was plus or minus 2,563. In other words the number of homes in which only English was spoken could range from 251,929 (254,492 - 2,563) to 257,055 (254,492 + 2,563), or a difference of 5,126. Although that is a broad range, for our purposes in Chapter 5 it was sufficient. It is important to know about margin of error because there may be contexts in which a broad margin of error causes results to be useless.
+
 
 ### 7.3 Textual data analysis
 
@@ -48,6 +53,12 @@ Influence of chat bots / AI: AI (large language models, natural language process
 * library-centric analyses
 > * numeric: changes in language spoken at home over time
 > * textual: sentiment w/r/t library spending & new programs
+
+## Summary
+
+In this chapter we learned that numerical, quantitative data analysis uses statistics to describe sets of data as well as to draw inferences about whatever the data measures. We learned that statistics are based on assumptions about the data that, when they are not true, can result in erroneous conclusions. We learned that just because there seems to be a relationship between two (or more) measurements, does not mean that one thing causes another. Causal relationships require additional statistical analysis.
+
+Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
  
 ## References
 
