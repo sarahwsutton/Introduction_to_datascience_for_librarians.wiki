@@ -23,7 +23,7 @@ Care should be taken when using descriptive statistics. In the exercise in Chapt
 
 ### 7.3 Textual data analysis
 
-Until quite recently, textual data analysis was associated with qualitative data analysis, which meant "analysing the subjective meaning or the social production of issues, events, or practices by collecting non-standardized data and analysing texts and images (Flick, 2022). With the advent of dramatically lower costs for massive data storage combined with machine learning came the ability to use computers to analyze textual data. In this context, massive data refers not only to more data than can be store in a spreadsheet but also more data than can be stored on a single computer, petabytes, exabytes, zettabytes, and yottabytes of data. Figure 7.1 depicts a table that should give you some idea of what those amounts of data mean. This is more data than a human could possibly analyze. Being able to store such massive amounts of data lead directly to being able to analyze these data using computers.
+Until quite recently, textual data analysis was associated with qualitative data analysis, which meant "analysing the subjective meaning or the social production of issues, events, or practices by collecting non-standardized data and analysing texts and images" (Flick, 2022). With the advent of dramatically lower costs for massive data storage combined with machine learning came the ability to use computers to analyze textual data. In this context, massive data refers not only to more data than can be store in a spreadsheet but also more data than can be stored on a single computer, petabytes, exabytes, zettabytes, and yottabytes of data. Figure 7.1 depicts a table that should give you some idea of what those amounts of data mean. This is more data than a human could possibly analyze. Being able to store such massive amounts of data lead directly to being able to analyze these data using computers. Since the focus of this book is on data scientific forms of data analysis, we will focus on the use of data science (rather than qualitative) techniques for analyzing text.
 
 Figure 7.1 Examples of Data Volumes
 
@@ -40,36 +40,8 @@ From the fields of computer science, information science, statistics, and lingui
 
 We also need to define the term algorithm. An algorithm in this context means a precise set of instructions used by a computer to solve a problem or perform a calculation ("Algorithm," 2025). Algorithms are powerful and they used for some things you may be familiar with but, perhaps, had not thought about. Algorithms are used to determine the order in which database search results are presented. Consider the last time you searched *Library and Information Science Source,* what order were your search presented in? You might answer, in order of their relevance to my search terms. That's correct, but how did the EbscoHost platform decide what was more relevant and what was less relevant? The answer is we don't know specifically, both because EbscoHost, like Google, does not share the specifics of their algorithms, but also because EbscoHost allows the libraries that subscribe to their databases to make some (not all) of the decisions about relevance.
 
+With these concepts in mind, we turn to one popular kind of computer based text analysis called sentiment analysis. Sentiment Analysis is a technique that uses natural language processing and machine learning to understand the emotional tone or sentiment expressed in text data. It is currently used more often by businesses to understand customer feedback, social media conversations, and other written content to identify positive, negative, or neutral sentiments. Also sometimes called opinion mining, sentiment analysis is credited with providing objective results with speeds approaching real time using large to extremely large bodies of text. It is important to recognize that like all computer assisted text analysis, the results are only as good as the data they are trained on. In other words, if an algorithm is trained using biased data, the results analyzing new data are likely to also be biased.^*
 
  
 
-
-
-
-
-Influence of chat bots / AI: AI (large language models, natural language processing, machine learning ARE artificial intelligence).
-* Use of text-based data and copyright (proprietary library databases; analyzing HathiTrust data without viewing it)
-* https://aws.amazon.com/what-is/sentiment-analysis/#:~:text=A%20sentiment%20analysis%20system%20helps,customers%20associate%20with%20negative%20sentiment. 
-* library-centric analyses
-> * numeric: changes in language spoken at home over time
-> * textual: sentiment w/r/t library spending & new programs
-
-## Summary
-
-In this chapter we learned that numerical, quantitative data analysis uses statistics to describe sets of data as well as to draw inferences about whatever the data measures. We learned that statistics are based on assumptions about the data that, when they are not true, can result in erroneous conclusions. We learned that just because there seems to be a relationship between two (or more) measurements, does not mean that one thing causes another. Causal relationships require additional statistical analysis.
-
-Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
- 
-## References
-
-365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
-
-Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing.
-
-Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
-
-Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
-
-IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
-
-IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
+^* For a much more in-depth look at bias in big data analysis see Catherine D'Ignazio and Lauren Klein's book *Data Feminism.*
