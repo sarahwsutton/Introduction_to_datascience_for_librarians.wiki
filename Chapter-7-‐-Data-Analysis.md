@@ -42,7 +42,6 @@ We also need to define the term algorithm. An algorithm in this context means a 
 
 With these concepts in mind, we turn to one popular kind of computer based text analysis called sentiment analysis. Sentiment Analysis is a technique that uses natural language processing and machine learning to understand the emotional tone or sentiment expressed in text data. It is currently used more often by businesses to understand customer feedback, social media conversations, and other written content to identify positive, negative, or neutral sentiments. Also sometimes called opinion mining, sentiment analysis is credited with providing objective results with speeds approaching real time using large to extremely large bodies of text. It is important to recognize that like all computer assisted text analysis, the results are only as good as the data they are trained on. In other words, if an algorithm is trained using biased data, the results analyzing new data are likely to also be biased.^*
 
- 
 
 ^* For a much more in-depth look at bias in big data analysis see Catherine D'Ignazio and Lauren Klein's book *Data Feminism.*
 
