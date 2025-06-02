@@ -45,3 +45,17 @@ With these concepts in mind, we turn to one popular kind of computer based text 
  
 
 ^* For a much more in-depth look at bias in big data analysis see Catherine D'Ignazio and Lauren Klein's book *Data Feminism.*
+
+## References
+
+365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
+
+Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing.
+
+Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
+
+Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
+
+IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
+
+IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
