@@ -47,6 +47,14 @@ With these concepts in mind, we turn to one popular kind of computer based text 
 
 ## Exercise 7.3
 
+In this exercise we'll use sentiment analysis to examine a current, library-centric topic: the attitude toward libraries expressed in the New York times during 2023. 
+
+It is important to bear in mind that this analysis is not without bias. While it claims to be independent and non-partisan in its reporting, the New York Times editorial endorsements and overall coverage often reflect a left-leaning perspective. It was selected for this exercise because of the relative ease with which its content can be gathered for analysis.
+
+Start by downloading the Python libraries we'll need.
+
+
+
 ## Summary
 
 In this chapter we learned that numerical, quantitative data analysis uses statistics to describe sets of data as well as to draw inferences about whatever the data measures. We learned that statistics are based on assumptions about the data that, when they are not true, can result in erroneous conclusions. We learned that just because there seems to be a relationship between two (or more) measurements, does not mean that one thing causes another. Causal relationships require additional statistical analysis.
