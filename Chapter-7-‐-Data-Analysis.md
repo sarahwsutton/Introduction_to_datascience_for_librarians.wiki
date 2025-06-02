@@ -2,7 +2,7 @@
 
 Data analysis refers to manipulating a set of data in some way in order to answer a research question. In the research data life-cycle, analysis happens about mid-way through the process after planning, collection, cleaning, and, perhaps, initial visualization. Remember that we noted in chapter 4 that cleaning data in preparation for analysis is often the most time consuming part the work of a data scientist. In large part, this is because data are messy. But it is also because data analysis is very carefully planned at the start of a research project. Along with identifying a research problem and question(s), at the start of a research project the researcher will have identified what kind(s) of data will be used to answer their research questions and how that data will be used. Those decisions are often driven by the researcher's philosophical approach to research that was discussed in [Chapter 3](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-3-%E2%80%90-Data-and-Data-Management), section 3.1 on types of data. A researcher may even do a pilot test of their data analysis process to ensure that the type of data that is to be collected will yield appropriate results.
 
-### Numeric data analysis
+### 7.2 Numeric data analysis
 
 The analysis of numeric data, that is quantitative data, often makes use of the branch of mathematics known as statistics. Because there are entire courses and entire degrees in statistics and because this textbook assumes no prior mathematical or statistical knowledge, coverage of numeric data analysis here will necessarily be broad and shallow. The hope being that it will inspire a desire for additional leaning in the reader. Having said that, in this section we will cover some of the basic assumptions and approaches to statistics.
 
@@ -16,7 +16,9 @@ Inferential statistical analysis is used to make inferences, that is to draw con
 
 The other basic type of statistics that we often run into are descriptive statistics. Descriptive analysis of numeric data is used to describe the data, that is, to describe the characteristics of the thing that is being measured. Descriptive methods are related to inferential methods in that descriptive methods may be used to determine whether a group of things being measured for a research study (called a sample) is representative of the entire are close enough the the measurements from the entire 
 
-* Textual data analysis, possible on large scale since the advent of cheap storage
+### 7.3 Textual data analysis
+
+, possible on large scale since the advent of cheap storage
 Influence of chat bots / AI: AI (large language models, natural language processing, machine learning ARE artificial intelligence).
 * Use of text-based data and copyright (proprietary library databases; analyzing HathiTrust data without viewing it)
 * https://aws.amazon.com/what-is/sentiment-analysis/#:~:text=A%20sentiment%20analysis%20system%20helps,customers%20associate%20with%20negative%20sentiment. 
