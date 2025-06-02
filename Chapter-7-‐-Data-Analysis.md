@@ -74,3 +74,7 @@ Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
 IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
 
 IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
+
+Natural Language Toolkit. (2024). *Documentation.* Retrieved May 29, 2025 from http://nltk.org/
+
+PythonCheatSheet.org. (n.d.). *Python JSON module.* Retrieved May 29, 2025 from https://www.pythoncheatsheet.org/modules/json-module
