@@ -109,7 +109,7 @@ The code below contains Gemini's recommended revisions to the code. In the resul
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-14.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-15.png)
 
-
+# START HERE!
 
 
 
