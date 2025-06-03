@@ -78,7 +78,9 @@ Qualitative data analysis, including the analysis of unstructured bodies of text
 
 365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
 
-Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing.
+Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing
+
+AWS. (2025). *What is an API (application programming interface)?* Retrieved May 29, 2025 from https://aws.amazon.com/what-is/api/#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.
 
 Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
 
