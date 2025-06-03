@@ -71,6 +71,53 @@ The first step in this exercise is to obtain an API key from the NYT by visiting
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-2.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-3.png)
 
+Now you will store your NYT API key in a Python object for this session. Paste your actual API key over the words YOUR API KEY in the code block below.
+
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-4.png
+
+Now you're ready to run a query in the NYT. In the code block below you'll create a Python object called url which stores the URL for the query. Notice that the search term used below is 'library.' We know this because it follows the string 'articleresearch.json?q='. The server's response is stored in an object called 'response', which, in turn, is converted to a .json object called 'data'. Finally, the .json file is used to create a dataframe in which we will work with the data.
+
+#### Notes:
+1. "JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate" ("Introducing JSON," n.d.). 
+
+2. You could easily change the search by replacing the search term 'library' with another search term.
+
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-5.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-6.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-7.png
+
+We obtained 10 articles from the first page of results to our query, but there are more and we want to include them in our analysis. First, we'll try adding one more page of article results.
+
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-8.png
+
+So far, so good. Let's go for about 250 articles or 25 pages of results.
+
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-9.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-10.png
+
+As you can see, the code block above resulted in an error. The error is included here as an illustration of a common problem with this kind of data seeking with an API. The error is what is called a rate limit error, which we're getting here even though we included a 6 second pause between page requests. Google's AI, Gemini, explains the error this way:
+
+The loop is attempting to fetch 25 pages of results, and the time.sleep(6) call is intended to prevent hitting the rate limit. However, the New York Times Article Search API has a rate limit of 10 requests per minute [1]. Sleeping for 6 seconds between requests means sending a request every 6 seconds, which is 10 requests per minute. While this should theoretically keep you within the limit, network latency, slight variations in execution time, or other factors might cause you to exceed the limit occasionally, especially when making a large number of requests in a loop. Therefore, the most likely cause of the error is hitting the API rate limit, resulting in a response that does not contain the expected 'response' key.
+
+You may run the code above and then used the 'Explain error' link to view the full explaination of the error from Gemini.
+
+The code below contains Gemini's recommended revisions to the code. In the results you should notice that some rate limit errors are still occurring but that the requests were re-submitted for those pages and we did obtain 250 articles. Also note that it took approximately 2 minutes to fully run the code (the number just below the green check mark to the left of the code block).
+
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-11.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-12.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-13.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-14.png
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-15.png
+
+
+
+
+
+
+
+
+
+
 
 
 
