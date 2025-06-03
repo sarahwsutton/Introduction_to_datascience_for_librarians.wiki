@@ -45,13 +45,15 @@ With these concepts in mind, we turn to one popular kind of computer based text 
 
 ^* For a much more in-depth look at bias in big data analysis see Catherine D'Ignazio and Lauren Klein's book *Data Feminism.*
 
-## Exercise 7.3
+### Exercise 7.3
 
-In this exercise we'll use sentiment analysis to examine a current, library-centric topic: the attitude toward libraries expressed in the New York times during 2023. 
+In this exercise we'll use sentiment analysis to examine a current, library-centric topic: the attitude toward libraries expressed in the New York times during 2025. 
 
 It is important to bear in mind that this analysis is not without bias. While it claims to be independent and non-partisan in its reporting, the New York Times editorial endorsements and overall coverage often reflect a left-leaning perspective. It was selected for this exercise because of the relative ease with which its content can be gathered for analysis.
 
-Start by downloading the Python libraries we'll need. Most of them we have used in earlier chapters but a couple are new.
+Unlike the data we obtained from the U.S. Census in Chapter 5, in order to obtain the data from NYT articles, we'll need to have an API key. API is the acronym for application programming interface. "In the context of APIs, the word Application refers to any software with a distinct function. Interface can be thought of as a contract of service between two applications. This contract defines how the two communicate with each other using requests and responses (AWS, 2025). An API defines how one application, such as a Python notebook, can access data or functionality offered by another software program, such as the NYT server. When a request is made, the API processes it, executes the necessary actions, and returns a response, often in formats like JSON or XML. An API key is a unique identifier assigned to an individual or individual machine that gives them permission to make a request for data or functionality. API keys allow the owner of the data or functionality to protect and track the usage of their data and to control the number of requests an application can make within a given time period. 
+
+The first step in this exercise is to obtain an API key from the NYT by visiting their [developer portal](https://developer.nytimes.com/get-started). Follow the directions for creating an account and creating an API key unique to you. Next, download the Python libraries we'll need. Most of them we have used in earlier chapters but a couple are new.
 
 * Time includes functions that allow us to set the speed with which requests are sent and results returned so that we do not overload the server whose content we are obtaining.
 
@@ -64,8 +66,12 @@ Start by downloading the Python libraries we'll need. Most of them we have used 
 >* corpus, which contains a set of stopwords, that is words whose meaning is not useful in determining sentiment such as "a", "the", "and", and so on,
 
 >* Vader sentiment is a "lexicon", a repository of words and relationships between words used to help computers make sense of human language. There are multiple lexicons available for this purpose, Vader is one of the more popular lexicons. 
+
+
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-2.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-3.png)
+
+
 
 
 ## Summary
