@@ -82,18 +82,18 @@ Now you're ready to run a query in the NYT. In the code block below you'll creat
 
 2. You could easily change the search by replacing the search term 'library' with another search term.
 
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-5.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-6.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-7.png
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-5.png)
+![])https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-6.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-7.png)
 
 We obtained 10 articles from the first page of results to our query, but there are more and we want to include them in our analysis. First, we'll try adding one more page of article results.
 
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-8.png
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-8.png)
 
 So far, so good. Let's go for about 250 articles or 25 pages of results.
 
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-9.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-10.png
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-9.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-10.png)
 
 As you can see, the code block above resulted in an error. The error is included here as an illustration of a common problem with this kind of data seeking with an API. The error is what is called a rate limit error, which we're getting here even though we included a 6 second pause between page requests. Google's AI, Gemini, explains the error this way:
 
@@ -103,11 +103,11 @@ You may run the code above and then used the 'Explain error' link to view the fu
 
 The code below contains Gemini's recommended revisions to the code. In the results you should notice that some rate limit errors are still occurring but that the requests were re-submitted for those pages and we did obtain 250 articles. Also note that it took approximately 2 minutes to fully run the code (the number just below the green check mark to the left of the code block).
 
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-11.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-12.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-13.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-14.png
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-15.png
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-11.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-12.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-13.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-14.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-15.png)
 
 
 
