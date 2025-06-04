@@ -1,6 +1,4 @@
-## Chapter 6 - Visualizing Data
-
-### 6.1 Introduction
+## 6.1 Introduction
 
 Visual literacy is the ability to process visual information, to comprehend and make sense of imagage, which is something humans are inherently very good at (Johnson, 2019). It's something that many people do better than they do at making sense of a page full of either numbers or text. So, it's no surprise that researchers use visual aids like graphs and charts to help their audiences understand their research results, especially audiences who may not share the researcher's subject expertise. 
 
