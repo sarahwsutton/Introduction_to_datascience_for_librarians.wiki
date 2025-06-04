@@ -52,7 +52,7 @@ ___
 
 In order to use existing data sets successfully, it is very important to understand the original purpose of existing data sets, including the definitions of all variables, data collection methods, and how data are organized. Most downloadable data sets are located on web pages that also contain these kinds of information.
 
-## 3.5 Data Ethics
+## 3.4 Data Ethics
 
 Researchers have ethical responsibilities not only to the human subjects of research, but also to their data, whether it is collected from human subjects or not. The Federal Data Ethics Tenets were created in the U.S. in the early 2020s to "help federal data users make decisions ethically and promote accountability throughout the data
 lifecycle—as data are acquired, processed, disseminated, used, stored and disposed. Regardless of data type or use, those working with data in the public sector should have a foundational understanding of the Data Ethics Tenets" (Office of Management and Budget, n.d., p.2). They define data ethics as "Data Ethics are the norms of behavior that promote appropriate judgments and accountability when acquiring, managing, or using data, with the goals of protecting civil liberties, minimizing risks to individuals and society, and maximizing the public good" (Office of Management and Budget, n.d., p.9). The tenets are:
@@ -77,7 +77,7 @@ Some aspects of data ethics that are of special importance to data and informato
 
 In the context of this book and the exercises it includes, we will exercise ethical behavior toward the data we use specifically by respecting the rules for data scraping that web site require, by using data that does not impinge on the privacy rights of individuals, and by seeking to identify and mitigate bias we observe in the data and in our results.
 
-## 3.6 Conclusion
+## 3.5 Conclusion
 
 In this chapter we have learned quite a lot about data. We have learned about kinds of data, numerical and non-numerical. We have learned about the special rules for collecting and protecting data collected from human subjects of research. We have learned about the collection and of data that already exists. We have learned about the necessity for managing data and planning for that management. We have learned about expectations that we will collect and use data following ethical best practices.  What we have learned we will apply to working with data in later chapters.
 
