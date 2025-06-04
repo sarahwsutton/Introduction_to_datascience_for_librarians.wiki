@@ -168,6 +168,7 @@ In this chapter we learned that numerical, quantitative data analysis uses stati
 
 Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
 
+Download the [Python notebook with the code from this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_7_Homework.ipynb) and try it for yourself in Google Colab.
 
 ## References
 
