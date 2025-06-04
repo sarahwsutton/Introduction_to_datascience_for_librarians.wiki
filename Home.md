@@ -16,3 +16,5 @@ This book approaches learning about data science not only from the perspective o
 researchers in all disciplines to capture, store, wrangle, analyze, preserve, and make available to other researchers their data.
 
 Continue on to [Chapter 1](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-1-%E2%80%90-What's-in-it-for-Librarians%3F)
+
+<a href="https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki">Introduction to Data Science for Librarians</a> © 2025 by <a href="https://creativecommons.org">Sarah W. Sutton</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" style="max-width: 1em;max-height:1em;margin-left: .2em;">
