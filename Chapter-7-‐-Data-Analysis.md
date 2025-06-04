@@ -1,8 +1,8 @@
-### 7.1 Introduction
+## 7.1 Introduction
 
 Data analysis refers to manipulating and/or interacting with a set of data in some way in order to answer a research question. In the research data life-cycle, analysis happens about mid-way through the process after planning, collection, cleaning, and, perhaps, initial visualization. Remember that we noted in Chapter 4 that cleaning data in preparation for analysis is often the most time consuming part the work of a data scientist. In large part, this is because data are messy. But it is also because data analysis is very carefully planned at the start of a research project. Along with identifying a research problem and question(s), at the start of a research project the researcher will have identified what kind(s) of data will be used to answer their research questions and how that data will be used. Those decisions are often driven by the researcher's philosophical approach to research that was discussed in [Chapter 3](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-3-%E2%80%90-Data-and-Data-Management), section 3.1 on types of data. A researcher may even do a pilot test of their data analysis process to ensure that the type of data that is to be collected will yield appropriate results.
 
-### 7.2 Numeric data analysis
+## 7.2 Numeric data analysis
 
 The analysis of numeric data, that is quantitative data, often makes use of the branch of mathematics known as statistics. Because there are entire courses and entire degrees in statistics and because this textbook assumes no prior mathematical or statistical knowledge, coverage of numeric data analysis here will necessarily be broad and shallow. The hope being that it will inspire a desire for additional leaning in the reader. Having said that, in this section we will cover some of the basic assumptions and approaches to statistics.
 
@@ -21,7 +21,7 @@ Descriptive statistics are also used to summarize a set of data and so can be a 
 Care should be taken when using descriptive statistics. In the exercise in Chapter 5, as part of our data cleansing we removed rows that contained "margin of error" and kept only the rows that contained estimated number households in which each language was spoken. Margin of error represents the amounts that the estimates might be off by. For instance, in the data from Chapter 5 the estimate for the number of homes in which only English was spoken was 254,492 and the margin of error for that estimate was plus or minus 2,563. In other words the number of homes in which only English was spoken could range from 251,929 (254,492 - 2,563) to 257,055 (254,492 + 2,563), or a difference of 5,126. Although that is a broad range, for our purposes in Chapter 5 it was sufficient. It is important to know about margin of error because there may be contexts in which a broad margin of error causes results to be less useful.
 
 
-### 7.3 Textual data analysis
+## 7.3 Textual data analysis
 
 Until quite recently, textual data analysis was associated with qualitative data analysis, which meant "analysing the subjective meaning or the social production of issues, events, or practices by collecting non-standardized data and analysing texts and images" (Flick, 2022). With the advent of dramatically lower costs for massive data storage combined with machine learning came the ability to use computers to analyze textual data. In this context, massive data refers not only to more data than can be store in a spreadsheet but also more data than can be stored on a single computer. Figure 7.1 depicts a table that should give you some idea of what those amounts of data mean. This is more data than a human could possibly analyze. Being able to store such massive amounts of data lead directly to being able to analyze these data using computers. Since the focus of this book is on data scientific forms of data analysis, we will focus on the use of data science (rather than qualitative) techniques for analyzing text).
 
@@ -45,7 +45,7 @@ With these concepts in mind, we turn to one popular kind of computer based text 
 
 ^* For a much more in-depth look at bias in big data analysis see Catherine D'Ignazio and Lauren Klein's book *Data Feminism.*
 
-### Exercise 7.3
+## Exercise 7.3
 
 In this exercise we'll use sentiment analysis to examine a current, library-centric topic: the attitude toward libraries expressed in the New York times during 2025. 
 
