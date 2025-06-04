@@ -165,6 +165,10 @@ If you save your files to your temporary Colab session files, remember that you 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-34.png)
 
+Download the [Python notebook with the code from this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_5_Homework.ipynb) and try it for yourself in Google Colab.
+
+Continue on to [Chapter 6](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-6-%E2%80%90-Visualizing-Data).
+
 
 
 
