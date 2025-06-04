@@ -107,6 +107,10 @@ Finally, we'll need to export the chart so we can use in our presentation.
 
 Before closing your Colab session, be sure that your .png file is in your Google drive if that's where you saved it or than you download it to your own machine if you saved it in the Colab temporary session files.
 
+Download the [Python notebook with the code for this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_6_homework.ipynb) and try it for yourself in Google Colab.
+
+Continue on to [Chapter 7](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-7-%E2%80%90-Data-Analysis).
+
 ## References
 
 HathiTrust. (2025). *About the collection.* Retreived May 25, 2025 from https://www.hathitrust.org/the-collection/
