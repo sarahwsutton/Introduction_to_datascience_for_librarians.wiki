@@ -1,4 +1,4 @@
-### 5.1 Introduction
+## 5.1 Introduction
 
 This chapter is called Obtaining Data because the word obtaining covers both collecting data (e.g. creating new data) and gaining access to and acquiring existing data. Librarians, in their role as researchers, may collect data as part of a study. As we saw in Chapter 3, in their role providing research services, librarians may assist other researchers to find and use existing data as well as to manage, preserve, and store it.
 
@@ -10,7 +10,7 @@ In the first section of this chapter, we will follow a scenario created by Lin a
 
 In the second section of the chapter we'll learn to use existing data from the U.S. Census. But rather than then collecting data about unemployment rates among adults in the library's service population to learn about downloading Census data (as Lin and Scott do), we will collect data about languages spoken in the homes of children in K-12 public schools in order to plan a collection of new library materials in those languages.
 
-### 5.2 Web Scraping
+## 5.2 Web Scraping
 
 Web scraping is literally asking your computer to scrape data from an existing web site. The process is used to obtain a large amount of data in an efficient way and then organize the data for some purpose. The purpose may or may not be to directly answer a reseach question. For example, you might want to scrape book reviews from amazon.com to support collection development.
 
@@ -87,7 +87,7 @@ Now that we have our data cleaned and organized in a dataframe, it's probably a 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-17.png)
 
-### 5.3 U.S. Census data
+## 5.3 U.S. Census data
 
  According to the Census Bureau's web site, "Census data covers dozen of topics across 130+ surveys and programs. Get in the weeds with more than 2.5 million tables of raw data, maps, profiles, and more" (Census, 2025). It is so large that, again, teaching its use is beyond the scope of this book. But it is a treasure trove of data describing U.S. citizens that is often broken down geographically, which makes it an extremely useful tool for libraries wishing to learn more about their populations.
 
