@@ -109,7 +109,28 @@ The code below contains Gemini's recommended revisions to the code. In the resul
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-14.png)
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-15.png)
 
-# START HERE!
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-16.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-17.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-18.png)
+
+Now we can reduce the size of our df by pulling out only the colums (variables) needed for our text analysis, specifically the abstract, snippet, and headlines for each article.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-19.png)
+
+The first step in cleansing textual data is to break it down into chunks, usually individual words, using functions from the NLTK's tokenize package.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-20.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-21.png)
+
+Part of cleaning textual data is changing all words in the data set to lower case because Python differentiats bewteen upper and lower case. For example, Python would consider 'library' and 'Library' to be two different words.
+
+Another part of cleaning textual data is to remove words that hold little or no meaning, these are called stopwords and NLTK includes (and we have already loaded) a file containing a generic list of stopwords. You should know that in some situations you may need to create and add customized stopwords.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-22.png)
+
+
+
+
 
 
 
