@@ -15,4 +15,4 @@ Data science is also a VERY big topic and this book is an introduction. It’s m
 This book approaches learning about data science not only from the perspective of its application by libraries but also libraries’ developing programs and services to support
 researchers in all disciplines to capture, store, wrangle, analyze, preserve, and make available to other researchers their data.
 
-Next: [Table of Contents](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Table-of-Contents)
+Continue on to [Chapter 1](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-1-%E2%80%90-What's-in-it-for-Librarians%3F)
