@@ -1,4 +1,4 @@
-### 2.1 Introduction ###
+## 2.1 Introduction 
 
 This chapter includes example code snippets and code exercises. This version of the chapter includes images of the code snippets and coding exercises paired with images of their expected outputs. Readers are encouraged to download the [interactive (.ipynb) version of this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter%202%20(Homework).ipynb) then open it using Google Colab as is described below. To use the interactive file, click on the link then use the download icon as pictured in Figure 2.1.1 below to download a copy of the interactive file to your local machine. 
 
@@ -7,7 +7,7 @@ This chapter includes example code snippets and code exercises. This version of 
 
 Once you have downloaded the file you will be able to upload it to your Google drive and click on it to open it in Google Colab. Once it is open you will be able to run the code snippets and compare the outputs you get to the outputs pictured in this version of the chapter.
 
-### 2.2 Getting started in Google CoLab
+## 2.2 Getting started in Google CoLab
 
 There are a number of platforms on which Python code can be used and written. In data science these are often called integrated development environments, or IDEs for short. An IDE is a software application that combines multiple tools into a single interface or platform. Working in a programming interface makes programming (and troubleshooting or de-bugging) faster and more efficient, not to mention easier to learn.
 
@@ -20,7 +20,7 @@ In addition to IDEs, many advanced programmers will use their computer's command
 
 For the exercises and examples in this book we'll be using Google Colab instead of the command line interface because you can store files on an existing Google account and because it does not require you to download and configure any new software to use it. It is recommended for this course that you use your student Google account with Colab.
 
-### Exercise 2.1 Using Google Colab - Create a New Colab Notebook
+## Exercise 2.1 Using Google Colab - Create a New Colab Notebook
 #### Step 1 ####
 To get started, you should navigate to and log in to your student Google account. Once there, it is recommended that you create a new folder in which to save the files you create while working through the exercises in this book.
 
@@ -41,7 +41,7 @@ Give your file a new name by selecting the existing file name (the letters and n
  You've just created your first Python notebook, which uses the file type ".ipynb".
 
 
-### 2.3 Syntax ###
+## 2.3 Syntax
 
 The Oxford English dictionary definition of *syntax* is "The set of rules and principles in a language according to which words, phrases, and clauses are arranged to create well-formed sentences."  In the context of grammar, to be *well-formed* means to conform to the rules of grammar. In Python (and other programming languages), to be well-formed means to conform to the rules of Python, that is, to conform to Python syntax. This is important to us because only statements and commands that are well-formed, that is, correctly formatted according to the rules of the Python language will run correctly and output what is asked of them.
 
@@ -51,7 +51,7 @@ Some programming languages use indentation to make the code human readable, but 
 
 **NOTE:** In Python, print() is a function that sends whatever you've asked it to print to your screen (inside the parentheses), not to an actual printer.
 ___
-### Sidebar: Elements of a Code Snippet and Output in Colab
+## Sidebar: Elements of a Code Snippet and Output in Colab
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Sidebar%20ch%202%20elements%20of%20a%20code%20snippet.png)
 ___
 
@@ -61,13 +61,13 @@ We're talking about functions in this section about syntax because functions als
 
 A Python **function** is a pre-written piece of code that sends a command to the computer. Python syntax requires that a function have no spaces in their names and that they be followed by parentheses. Sometimes a function needs an **argument**, that is, additional information, in order to run correctly. The argument(s) are placed between the function's parentheses. Sometimes the argument must be enclosed in quotation marks. When you use an argument in a function, you are said to have **passed** the argument to the function.
 
-### Exercise 2.2 ####
+## Exercise 2.2 
 
 print() is a simple function that will send whatever argument you include between the parentheses to your screen (which you saw in Exercise 2.1). Let's give it a try. In the code block below, replace "your name here" with your name (including the quotation marks).
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Ex%202.2.png)
 
-### 2.3 Comments ###
+## 2.3 Comments
 
 When you precede a line in a block of code with a hash mark, #, Python will read it as a comment and not act on whatever follows the hash mark. Comments are used to make code more readable, to explain a piece of code, and to prevent a piece of code from being executed while keeping it visible.
 
@@ -77,7 +77,7 @@ What do you think will be output to your screen based on the following code with
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2.3%20output.png)
 
-### 2.4 Variables and data types ###
+## 2.4 Variables and data types 
 
 In order to work with data in Python, you have to give it a name and a value. The combination is referred to as a **variable**.The variable name is how you will refer to the data when you want the computer to do somthing with it. The value is the data itself. The value can be a single number or letter or a huge list of things.
 
@@ -124,7 +124,7 @@ Finally, if a variable is one type and you need it to be another, you can often 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/myString%3Dstr(3).png)
 
-### 2.5 Functions and Methods ###
+## 2.5 Functions and Methods 
 
 When I was first learning Python, I had trouble with the difference between functions and methods. As we learned in section 2.2 above, a Python function is a pre-written piece of code that sends a command to the computer. It has a name, like print, which is used to invoke it, followed by a set of parentheses in which you sometimes must insert an argument.
 
@@ -141,13 +141,13 @@ object.method()
 A simple method used on a variable that is a string is .capitalize()
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/CreateStringVar.png)
 
-### 2.6 Python Libraries Dataframes ###
+## 2.6 Python Libraries Dataframes 
 
 Python has a lot of built in functions that are used for simple and/or common tasks. We've already used the print() function, which outputs something to your screen (rather than printing it on a local printer). The print() function is built in to Python, but there are also collections of functions called **libraries** that can be imported into and used in Python for various specific tasks. **Pandas** is the name of one of the most common Python libraries. It contains functions and code used to clean up data and prepare it for analysis as well as functions and code for conducting data analysis. We'll be using Pandas and other Python libraries.
 
 A **dataframe** is a tool used in Pandas to organize data into columns and rows and then perform operations on that data. Think of it as a powerful spreadsheet. Unlike a spreadsheet, a dataframe can be used with very large sets of data, also known as big data.
 
-### Exercise 2.6.1 Create a dataframe ###
+## Exercise 2.6.1 Create a dataframe 
 
 In this exercise, we'll make up some data, add it to a dataframe, perform some simple operations on it, and print the results to our screen.
 
@@ -167,7 +167,7 @@ There are several ways to import data into a Python Pandas dataframe:
 
 We'll practice each one below.
 
-### Exercise 2.6.2 Create a dataframe from temporary Colab files ###
+## Exercise 2.6.2 Create a dataframe from temporary Colab files
 
 In this example, you'll upload an existing data file to the temporary Colab folder from your local machine, create a dataframe, save the dataframe to a file, and return the new file to your local machine. **Important** Remember that none of the files you add to the temporary Colab folder will be saved after then end of your session so you must download them before you end the session.
 
@@ -195,7 +195,7 @@ Watch [this short step-by-step video](https://youtu.be/z6-ZLKOCdo8) then try it 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/2-6-4.png)
 
-### 2.7 Conclusion ###
+## 2.7 Conclusion 
 
 In this chapter you've learned how to get started using the Python programming language in Google Colab. Remember that Python is a language just like English. While English is used for communication between people, Python is used for communication between people and machines. Like English, Python has it's own "grammatical" rules and structures. In English it's important to know how to structure a sentence correctly in order to clearly convey your message to another person. In Python the same thing occurs. If you don't follow the rules correctly, you're message may become garbled and you'll often receive an error instead of the output you were hoping for.
 
