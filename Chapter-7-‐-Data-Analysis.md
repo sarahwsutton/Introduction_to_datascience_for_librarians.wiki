@@ -151,7 +151,7 @@ We have some results! We can see that there is an almost equal number of positiv
 These results show a list of the 10 most frequent.y used words in our data set. We might also want a visualization of this list. A bar chart would be a good choice, and we'll plot the top 25 words.
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-28.png)
-https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/word_frequency_bar_chart.png
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/word_frequency_bar_chart.png)
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-29.png)
 
@@ -168,36 +168,6 @@ In this chapter we learned that numerical, quantitative data analysis uses stati
 
 Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
 
-
-## References
-
-365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
-
-Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing
-
-AWS. (2025). *What is an API (application programming interface)?* Retrieved May 29, 2025 from https://aws.amazon.com/what-is/api/#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.
-
-Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
-
-Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
-
-IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
-
-IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
-
-*Introducing JSON.* (n.d.). Retrieved May 29, 2025 from https://www.json.org/json-en.html
-
-Natural Language Toolkit. (2024). *Documentation.* Retrieved May 29, 2025 from http://nltk.org/
-
-PythonCheatSheet.org. (n.d.). *Python JSON module.* Retrieved May 29, 2025 from https://www.pythoncheatsheet.org/modules/json-module
-
-
-
-## Summary
-
-In this chapter we learned that numerical, quantitative data analysis uses statistics to describe sets of data as well as to draw inferences about whatever the data measures. We learned that statistics are based on assumptions about the data that, when they are not true, can result in erroneous conclusions. We learned that just because there seems to be a relationship between two (or more) measurements, does not mean that one thing causes another. Causal relationships require additional statistical analysis.
-
-Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
 
 ## References
 
