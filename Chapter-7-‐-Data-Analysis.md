@@ -128,17 +128,68 @@ Another part of cleaning textual data is to remove words that hold little or no 
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-22.png)
 
+At this point we might like to use a visualization of our data in order to get a sense of what sentiment analysis might uncover but also to determine whether there are any additional words with little meaning that might need to be removed. We'll use a wordcloud for this.
+
+The code block below is modified from code written by Mingqian Liu, Xinyu Li, Xin Xiang, Yanfeng Zhang ([https://github.com/XinXiang0307/MBTI-reddit-project-team-10_public](https://github.com/XinXiang0307/MBTI-reddit-project-team-10_public)).
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-23.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/wordcloud.png)
+
+The word cloud looks pretty good so we won't make any changes to our data at this point. But we will download the word cloud to our local computer in case we decide to use in a presentation or publication.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-24.png)
+
+Up to now we've collected and cleaned up our data so that it will work correctly in our analysis. As you can see, that takes a lot of time and effort, sometimes more than the analysis itself will take! Now, however, we're ready to run our sentiment analysis.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-25.png)
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-26.png)
+
+We have some results! We can see that there is an almost equal number of positive word and negative words in our textual data. This suggests that the NYT reporting on libraries is fairly well balanced. We can take the analysis even further by taking a look at the most frequently used words in our data.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-27.png)
+
+These results show a list of the 10 most frequent.y used words in our data set. We might also want a visualization of this list. A bar chart would be a good choice, and we'll plot the top 25 words.
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-28.png)
+https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/word_frequency_bar_chart.png
+
+![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/7-29.png)
+
+It's not surprising that the word 'library' is the most frequent word in our data set since that's the term we searched for. Nor is it a surpize that words 'new' and 'york' appear in our list of the 25 most frequent words since the source of our data is the NYT. It is interesting that the top 25 most frequent words list includes the words 'trump' and 'congress', which suggests a relationship between libraries and the current presidential administration. Combined with the results of the sentiment analysis, specifically the almost equal number of positive word and negative words in our textual data, suggests that the relationship, as reported in the NYT, is neither overly negative nor overly positive.
+
+As you may have noticed, there are several directions in which this analysis could be continued: 
+* There are some relatively meaningless word in our top 25 that might be added to a customized stopword list, for example 'also', 'first', 'one', and 'two'.
+* Our original search query was for the word 'library', if we changed it to 'libraries' or included both 'library' and 'libraries' in our search we might see a change in our results.
+* This type of analysis, especially the visualizations, might also benefit from an exploration of n-grams in the data. For example we might find the bigrams like 'public library', tri-grams like 'librarian of congress', and so on. 
+
+## 7.4 Summary
+
+In this chapter we learned that numerical, quantitative data analysis uses statistics to describe sets of data as well as to draw inferences about whatever the data measures. We learned that statistics are based on assumptions about the data that, when they are not true, can result in erroneous conclusions. We learned that just because there seems to be a relationship between two (or more) measurements, does not mean that one thing causes another. Causal relationships require additional statistical analysis.
+
+Qualitative data analysis, including the analysis of unstructured bodies of text, has traditionally been done by humans on a relatively small scale, but the advent of inexpensive data storage combined with advances in computing (such as text mining, natural language processing, and machine learning) have made possible the analysis of very large corpora of texts. The existence of the latter processes, however, does not in any way negate the value of the former processes. 
 
 
+## References
 
+365 Data Science. (2025). *What is a distribution in statistics?* Retrieved May 30, 2025 from https://365datascience.com/tutorials/statistics-tutorials/distribution-in-statistics/
 
+Algorithm. (2025). In *Wikipedia.* http://en.wikipedia.org/wiki/Algorithm#:~:text=In%20mathematics%20and%20computer%20science,performing%20calculations%20and%20data%20processing
 
+AWS. (2025). *What is an API (application programming interface)?* Retrieved May 29, 2025 from https://aws.amazon.com/what-is/api/#:~:text=API%20stands%20for%20Application%20Programming,other%20using%20requests%20and%20responses.
 
+Google Cloud. (n.d.). *What is machine learning (ML)?* Retrieved May 29, 2025 from http://cloud.google.com/learn/what-is-machine-learning
 
+Flick, U. (2022). *An introduction to qualitative research* (7th ed.). Sage.
 
+IBM. (2023). *Leveraging user-generated social media content with text-mining examples.* Retrieved May 29, 2025 from https://www.ibm.com/think/topics/text-mining-use-cases#:~:text=streamline%20the%20process.-,What%20is%20text%20mining?,giving%20companies%20a%20competitive%20edge.
 
+IBM. (2024). *What is NLP (natural language processing?* Retrieved May 29, 2025 from http://ibm.com/think/topics/natural-language-processing#:~:text=Statistical%20NLP&text=This%20relies%20on%20machine%20learning,on%20Touch-Tone%20telephones).
 
+*Introducing JSON.* (n.d.). Retrieved May 29, 2025 from https://www.json.org/json-en.html
 
+Natural Language Toolkit. (2024). *Documentation.* Retrieved May 29, 2025 from http://nltk.org/
+
+PythonCheatSheet.org. (n.d.). *Python JSON module.* Retrieved May 29, 2025 from https://www.pythoncheatsheet.org/modules/json-module
 
 
 
