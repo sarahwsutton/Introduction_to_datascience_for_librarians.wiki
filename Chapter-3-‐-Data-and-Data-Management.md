@@ -1,4 +1,4 @@
-### 3.1 Types of data
+## 3.1 Types of data
 
 In chapter 2, you learned about data and types of data used in Python programming. In this chapter we approach the idea of data and data types in a slightly different perspective. The approach here is broader. If you think of Python and other programming languages as "tools" for data science, then the approach to data taken in this chapter could be said to be tool agnostic, that is we will examine some universal meanings for and properties of data that do not change depending on the tool being used.
 
@@ -16,7 +16,7 @@ Philosophically, many quantitative reseachers believe that a phenomenon may be u
 
 Although some believe that qualitative reseach and quantitative research are contradictory, many others believe that they are compatible and can be combined in compliment to one another to produce good results. Data science encompases both types of research and data, often in very large quantitites. For instance, techniques such as sentiment analysis make use of vast corpuses of texts to analyze arguably subjective results may be combined with statistical techniques applied to quantitative data. In the exercizes in this book we will work mainly with numerical, quantitative data.
 
-### 3.2 Collecting data from human subjects
+## 3.2 Collecting data from human subjects
 
 All data collection is subject to rules and best practices, but data collected from human subjects is arguably subject to the greatest number of rules, ethical principles, and laws. In the U.S., the Office of Human Research Protections is part of the Department of Health and Human Services (HHS) that is responsible for overseeing the U.S. law related to human subjects research found in the [Code of Federal Regulations at 45 C.F.R. Part 46](https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html). These laws are intended to protect humans who participate in research from harm that might arise as a result of that participation.
 
@@ -26,7 +26,7 @@ There is human subjects research training available from a variety of sources in
 
 Some research data pertaining to humans does not require IRB approval, that includes existing data sets such as U.S. Census data, which we will use in some of the exercizes in this book. U.S. Census data is freely available. Sources of existing data, from human subjects and other kinds of data, are the subject of the next section.
 
-### 3.3 Sources of existing data
+## 3.3 Sources of existing data
 
 Over the past few decades, as increases in computer storage and decreases in the cost of that storage occured, it has become more and more common for researchers to archive their raw data and, in some cases, make it available to other researchers. In fact, in some cases, grant funding agencies may require that research data from a funded research project be archived and shared. In other cases, data that are collected by a government agency, such as the weather data used in Chapter 2, are made freely available. College and university libraries are often responsible for maintaining archives of raw data sets created by the institutional scholars and researchers they support as part of their institutional repositories. In all cases of existing data sets, special care is taken by researchers and by those responsible for maintaining the repositories and archives storing the data to remove any trace of information that might personally identify individual human subjects of research.
 
@@ -81,6 +81,8 @@ In the context of this book and the exercises it includes, we will exercise ethi
 
 In this chapter we have learned quite a lot about data. We have learned about kinds of data, numerical and non-numerical. We have learned about the special rules for collecting and protecting data collected from human subjects of research. We have learned about the collection and of data that already exists. We have learned about the necessity for managing data and planning for that management. We have learned about expectations that we will collect and use data following ethical best practices.  What we have learned we will apply to working with data in later chapters.
 
+Continue on to [Chapter 4:](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-4-%E2%80%90-Preparing-Data-for-Analysis)
+
 ## References
 7 data ethics examples you must know in 2025. (2024, December 26). Atlan. https://atlan.com/data-ethics-examples/
 
@@ -114,4 +116,3 @@ U.S. Census Bureau. (2023). *Using the American Community Survey Table-Based Sum
 
 U.S. Department of Health and Human Services (HHS). (2021). *Lesson 3: What are IRBs?.* Retrieved April 22, 2025 from https://www.hhs.gov/ohrp/education-and-outreach/online-education/human-research-protection-training/lesson-3-what-are-irbs/index.html
 
-Continue on to [Chapter 4:](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-4-%E2%80%90-Preparing-Data-for-Analysis)
