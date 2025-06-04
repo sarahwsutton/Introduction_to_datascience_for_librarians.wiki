@@ -15,7 +15,7 @@ As a way of considering the breadth of data science, consider statistics. Statis
 ontologies, data streaming, and the social sciences included in the box that is meant to depict
 the breadth of data science. Those should be familiar terms to you because they’re all things that we’re interested in in library and information science.
 
-### 1.2 Why learn about data science? What's in it for libraries and librarians?
+## 1.2 Why learn about data science? What's in it for libraries and librarians?
 
 We'll explore data science in terms of what it is and how to apply it to work in libraries and information centers from by taking by taking a two pronged approach. The first is considering how libraries might apply data science techniques to library problems like using data to support public library outreach
 efforts and as part of user needs analyses. It's about how can we USE data science in libraries.
@@ -29,6 +29,6 @@ As long ago as the mid 2000s libraries were providing data services. The Texas D
 The idea was that rather than each institution spending dollars and man-hours on their own repositories, they could combine those efforts, share the workload, and make those research results more widely available. TDL's collection included not only the final reports of
 research like journal articles, but also the other research by products such as interim progress reports to grant funders of research, audio and video materials related to research, and even the raw data upon which research was being conducted.
 
-Next: [Chapter 2 - Python Programming for Data Science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-2-%E2%80%90-Python-Programming-for-Data-Science)
+Continue on to [Chapter 2 - Python Programming for Data Science](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-2-%E2%80%90-Python-Programming-for-Data-Science).
 
 
