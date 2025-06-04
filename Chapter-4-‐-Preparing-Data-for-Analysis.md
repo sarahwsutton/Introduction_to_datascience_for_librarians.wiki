@@ -127,7 +127,7 @@ There are several other, more effective and efficient ways to look for outliers 
 
 In this chapter we learned about the importance of preparing data for analaysis. Cleansing data "refers to the process of identifying errors, anomalies, and inconsistencies in the dataset" (Amit, 2024) and transforming data "refers to formatting, restructuring, and modifying the original data to a more suitable or recommeneded format" (Amit, 2024). Performing these operations helps us not only to become familiar with our data but also to know that our data are appropriate for the analyses we wish to perform in order to answer our research questions. This knowledge can be very helpful in the data collection process because it prevents us from spending a lot of effort to collect or obtain data on which we are unable to perform the analyses necessary for answering our research questions.
 
-Download the [Python notebook with the code for this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_homework.ipynb) and try it for yourself in Google Colab.
+Download the [Python notebook with the code for this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_Homework.ipynb) and try it for yourself in Google Colab.
 
 Continue on to [Chapter 5](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data).
 
