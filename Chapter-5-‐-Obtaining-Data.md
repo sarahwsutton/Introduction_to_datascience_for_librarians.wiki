@@ -124,7 +124,7 @@ Instead of "Index" and "0", let's change our column (variable) names to 'Name' a
 
 Now we want to replace the data labels (e.g. C16001_038MA) with more human readable labels so  we create a df where the name column has the variable code and the label column has the human readable variable name.
 
-Since I have the data labels in a .csv file, I can create a data frame containing them.
+Download the data labels from [ACSDT5Y2023.C16001-Column-Metadata.csv](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/ACSDT5Y2023.C16001-Column-Metadata.csv). Remember that once you open the file at this link, you should click on the "Download raw file" to download it to your local machine, then upload it to your Colab session or the Google drive you're using with your Colab.
 
 ![](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/5-24.png)
 
