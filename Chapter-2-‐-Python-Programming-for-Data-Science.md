@@ -201,6 +201,7 @@ In this chapter you've learned how to get started using the Python programming l
 
 You've learned about the structure of the Python language and you've learned some very basic Python commands and code. You also had a chance to practice some of what you learned. You'll be applying what you learned and building on it throughout the rest of this book.
 
+Download [this page as a Python notebook](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter%202%20(Homework).ipynb) to try these exercises for yourself.
 Continue on to [Chapter 3: Data and Data Management](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-3-%E2%80%90-Data-and-Data-Management)
 
 
