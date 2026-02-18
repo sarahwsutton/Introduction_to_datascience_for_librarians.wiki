@@ -107,7 +107,7 @@ Before closing your Colab session, be sure that your .png file is in your Google
 
 Download the [Python notebook with the code for this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_6_homework.ipynb) and try it for yourself in Google Colab.
 
-Continue on to [Chapter 7](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-7-%E2%80%90-Data-Analysis).
+Continue on to [Chapter 7 - Data Analysis](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-7-%E2%80%90-Data-Analysis).
 
 ## References
 
