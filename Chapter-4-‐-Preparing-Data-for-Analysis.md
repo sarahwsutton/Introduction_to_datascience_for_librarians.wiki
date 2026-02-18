@@ -127,9 +127,11 @@ There are several other, more effective and efficient ways to look for outliers 
 
 In this chapter we learned about the importance of preparing data for analaysis. Cleansing data "refers to the process of identifying errors, anomalies, and inconsistencies in the dataset" (Amit, 2024) and transforming data "refers to formatting, restructuring, and modifying the original data to a more suitable or recommeneded format" (Amit, 2024). Performing these operations helps us not only to become familiar with our data but also to know that our data are appropriate for the analyses we wish to perform in order to answer our research questions. This knowledge can be very helpful in the data collection process because it prevents us from spending a lot of effort to collect or obtain data on which we are unable to perform the analyses necessary for answering our research questions.
 
-Download the [Python notebook with the code for this chapter](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_Homework.ipynb) and try it for yourself in Google Colab.
 
-Continue on to [Chapter 5](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data).
+
+Download [this page as a Python notebook](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_Homework.ipynb) to try these exercises for yourself.
+
+Continue on to [Chapter 5: Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
 
 ### References
 
@@ -137,9 +139,5 @@ Amit, P. (2024, February 13). Data cleaning in data science: Process, benefits a
 
 Sarih, H., Tchangani, A. P., Medjaher, K., & Pere, E. (2019). Data preparation and preprocessing for broadcast systems monitoring in PHM framework. 2019 6th International Conference on Control, Decision and Information Technologies (CoDIT), 1444–1449. https://doi.org/10.1109/codit.2019.8820370
 
-Continue on to [Chapter 5 - Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
 
-Download [this page as a Python notebook](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_Homework.ipynb) to try these exercises for yourself.
-
-Continue on to [Chapter 5: Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
 
