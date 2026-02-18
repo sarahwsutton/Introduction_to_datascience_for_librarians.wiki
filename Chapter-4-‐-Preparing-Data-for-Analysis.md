@@ -139,3 +139,7 @@ Sarih, H., Tchangani, A. P., Medjaher, K., & Pere, E. (2019). Data preparation a
 
 Continue on to [Chapter 5 - Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
 
+Download [this page as a Python notebook](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/blob/main/Chapter_4_Homework.ipynb) to try these exercises for yourself.
+
+Continue on to [Chapter 5: Obtaining Data](https://github.com/sarahwsutton/Introduction_to_datascience_for_librarians/wiki/Chapter-5-%E2%80%90-Obtaining-Data)
+
